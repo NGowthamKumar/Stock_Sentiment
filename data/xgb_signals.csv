@@ -1,209 +1,216 @@
 ticker,up_probability,signal,confidence
-ZENSARTECH.NS,73.6,🟢 STRONG BULLISH,High Confidence
-ADANIPORTS.NS,73.4,🟢 STRONG BULLISH,High Confidence
-ADANIGREEN.NS,72.9,🟢 STRONG BULLISH,High Confidence
-FIVESTAR.NS,70.9,🟡 MILD BULLISH,High Confidence
-IPCALAB.NS,70.2,🟡 MILD BULLISH,High Confidence
-DATAPATTNS.NS,69.0,🟡 MILD BULLISH,High Confidence
-DRREDDY.NS,68.7,🟡 MILD BULLISH,High Confidence
-HOMEFIRST.NS,68.5,🟡 MILD BULLISH,High Confidence
-AMBER.NS,68.5,🟡 MILD BULLISH,High Confidence
-BAJAJ-AUTO.NS,67.4,🟡 MILD BULLISH,High Confidence
-BRITANNIA.NS,67.3,🟡 MILD BULLISH,High Confidence
-WESTLIFE.NS,67.1,🟡 MILD BULLISH,High Confidence
-HAVELLS.NS,67.1,🟡 MILD BULLISH,High Confidence
-ADANIENSOL.NS,66.6,🟡 MILD BULLISH,High Confidence
-DABUR.NS,66.4,🟡 MILD BULLISH,High Confidence
-MARUTI.NS,65.7,🟡 MILD BULLISH,High Confidence
-VOLTAS.NS,65.7,🟡 MILD BULLISH,High Confidence
-IEX.NS,65.6,🟡 MILD BULLISH,High Confidence
-MUTHOOTFIN.NS,65.4,🟡 MILD BULLISH,High Confidence
-LODHA.NS,65.3,🟡 MILD BULLISH,High Confidence
-MANAPPURAM.NS,65.3,🟡 MILD BULLISH,High Confidence
-EICHERMOT.NS,64.9,🟡 MILD BULLISH,Medium Confidence
-GRANULES.NS,64.6,🟡 MILD BULLISH,Medium Confidence
-SCHAEFFLER.NS,64.2,🟡 MILD BULLISH,Medium Confidence
-IIFL.NS,64.2,🟡 MILD BULLISH,Medium Confidence
-CESC.NS,64.2,🟡 MILD BULLISH,Medium Confidence
-MPHASIS.NS,64.0,🟡 MILD BULLISH,Medium Confidence
-BLUESTARCO.NS,63.8,🟡 MILD BULLISH,Medium Confidence
-CHOLAFIN.NS,63.5,🟡 MILD BULLISH,Medium Confidence
-IRCTC.NS,63.3,🟡 MILD BULLISH,Medium Confidence
-SUNTV.NS,63.1,🟡 MILD BULLISH,Medium Confidence
-EASEMYTRIP.NS,63.0,🟡 MILD BULLISH,Medium Confidence
-ADANIPOWER.NS,62.5,🟡 MILD BULLISH,Medium Confidence
-JPPOWER.NS,62.5,🟡 MILD BULLISH,Medium Confidence
-ONGC.NS,62.4,🟡 MILD BULLISH,Medium Confidence
-HEROMOTOCO.NS,62.4,🟡 MILD BULLISH,Medium Confidence
-KAYNES.NS,62.3,🟡 MILD BULLISH,Medium Confidence
-HDFCAMC.NS,62.2,🟡 MILD BULLISH,Medium Confidence
-ALKEM.NS,62.0,🟡 MILD BULLISH,Medium Confidence
-INDUSINDBK.NS,62.0,🟡 MILD BULLISH,Medium Confidence
-IRCON.NS,61.8,🟡 MILD BULLISH,Medium Confidence
-RVNL.NS,61.6,🟡 MILD BULLISH,Medium Confidence
-CIPLA.NS,61.5,🟡 MILD BULLISH,Medium Confidence
-POLICYBZR.NS,61.4,🟡 MILD BULLISH,Medium Confidence
-GODREJPROP.NS,61.4,🟡 MILD BULLISH,Medium Confidence
-TATACONSUM.NS,61.2,🟡 MILD BULLISH,Medium Confidence
-NESTLEIND.NS,61.1,🟡 MILD BULLISH,Medium Confidence
-ABCAPITAL.NS,61.0,🟡 MILD BULLISH,Medium Confidence
-NBCC.NS,60.9,🟡 MILD BULLISH,Medium Confidence
-PDRP.NS,60.9,🟡 MILD BULLISH,Medium Confidence
-ROUTE.NS,60.9,🟡 MILD BULLISH,Medium Confidence
-PAGEIND.NS,60.9,🟡 MILD BULLISH,Medium Confidence
-MARICO.NS,60.6,🟡 MILD BULLISH,Medium Confidence
-NAM-INDIA.NS,60.5,🟡 MILD BULLISH,Medium Confidence
-MRPL.NS,60.4,🟡 MILD BULLISH,Medium Confidence
-TANLA.NS,60.1,🟡 MILD BULLISH,Medium Confidence
-SKFINDIA.NS,60.1,🟡 MILD BULLISH,Medium Confidence
-MASTEK.NS,60.1,🟡 MILD BULLISH,Medium Confidence
-SJVN.NS,60.0,⚪ NEUTRAL,Medium Confidence
-MAXHEALTH.NS,59.8,⚪ NEUTRAL,Medium Confidence
-HINDZINC.NS,59.5,⚪ NEUTRAL,Medium Confidence
-NAVINFLUOR.NS,59.2,⚪ NEUTRAL,Medium Confidence
-DEEPAKNTR.NS,59.0,⚪ NEUTRAL,Medium Confidence
-PIDILITIND.NS,59.0,⚪ NEUTRAL,Medium Confidence
-ACC.NS,58.7,⚪ NEUTRAL,Medium Confidence
-NAUKRI.NS,58.6,⚪ NEUTRAL,Medium Confidence
-KPIL.NS,58.5,⚪ NEUTRAL,Medium Confidence
-MMTC.NS,58.5,⚪ NEUTRAL,Medium Confidence
-SPICEJET.NS,58.1,⚪ NEUTRAL,Medium Confidence
-ADANIENT.NS,57.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-CAMS.NS,57.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ADANIPORTS.NS,73.8,🟢 STRONG BULLISH,High Confidence
+NYKAA.NS,72.9,🟢 STRONG BULLISH,High Confidence
+ZENSARTECH.NS,72.7,🟢 STRONG BULLISH,High Confidence
+DATAPATTNS.NS,72.2,🟢 STRONG BULLISH,High Confidence
+WESTLIFE.NS,70.5,🟡 MILD BULLISH,High Confidence
+ADANIGREEN.NS,70.2,🟡 MILD BULLISH,High Confidence
+IRCON.NS,69.3,🟡 MILD BULLISH,High Confidence
+AMBER.NS,68.8,🟡 MILD BULLISH,High Confidence
+DABUR.NS,68.0,🟡 MILD BULLISH,High Confidence
+VOLTAS.NS,67.8,🟡 MILD BULLISH,High Confidence
+DRREDDY.NS,67.2,🟡 MILD BULLISH,High Confidence
+GRANULES.NS,66.6,🟡 MILD BULLISH,High Confidence
+FIVESTAR.NS,66.6,🟡 MILD BULLISH,High Confidence
+MARUTI.NS,65.9,🟡 MILD BULLISH,High Confidence
+RVNL.NS,65.9,🟡 MILD BULLISH,High Confidence
+EICHERMOT.NS,65.6,🟡 MILD BULLISH,High Confidence
+IPCALAB.NS,65.5,🟡 MILD BULLISH,High Confidence
+HAVELLS.NS,65.2,🟡 MILD BULLISH,High Confidence
+CHOLAFIN.NS,64.9,🟡 MILD BULLISH,Medium Confidence
+SCHAEFFLER.NS,64.9,🟡 MILD BULLISH,Medium Confidence
+LODHA.NS,64.9,🟡 MILD BULLISH,Medium Confidence
+BRITANNIA.NS,64.5,🟡 MILD BULLISH,Medium Confidence
+HOMEFIRST.NS,64.5,🟡 MILD BULLISH,Medium Confidence
+ONGC.NS,64.3,🟡 MILD BULLISH,Medium Confidence
+MUTHOOTFIN.NS,64.0,🟡 MILD BULLISH,Medium Confidence
+JPPOWER.NS,63.9,🟡 MILD BULLISH,Medium Confidence
+BLUESTARCO.NS,63.9,🟡 MILD BULLISH,Medium Confidence
+PNCINFRA.NS,63.9,🟡 MILD BULLISH,Medium Confidence
+ADANIENSOL.NS,63.6,🟡 MILD BULLISH,Medium Confidence
+TANLA.NS,63.4,🟡 MILD BULLISH,Medium Confidence
+IIFL.NS,63.3,🟡 MILD BULLISH,Medium Confidence
+NESTLEIND.NS,63.2,🟡 MILD BULLISH,Medium Confidence
+SJVN.NS,63.1,🟡 MILD BULLISH,Medium Confidence
+IOC.NS,63.0,🟡 MILD BULLISH,Medium Confidence
+PAGEIND.NS,63.0,🟡 MILD BULLISH,Medium Confidence
+ADANIPOWER.NS,62.9,🟡 MILD BULLISH,Medium Confidence
+GODREJPROP.NS,62.8,🟡 MILD BULLISH,Medium Confidence
+ABCAPITAL.NS,62.6,🟡 MILD BULLISH,Medium Confidence
+INDUSINDBK.NS,62.6,🟡 MILD BULLISH,Medium Confidence
+ALKEM.NS,62.5,🟡 MILD BULLISH,Medium Confidence
+MASTEK.NS,62.5,🟡 MILD BULLISH,Medium Confidence
+HINDCOPPER.NS,62.3,🟡 MILD BULLISH,Medium Confidence
+HINDZINC.NS,62.2,🟡 MILD BULLISH,Medium Confidence
+EASEMYTRIP.NS,62.0,🟡 MILD BULLISH,Medium Confidence
+BAJAJ-AUTO.NS,61.7,🟡 MILD BULLISH,Medium Confidence
+SUNTV.NS,61.7,🟡 MILD BULLISH,Medium Confidence
+TATACONSUM.NS,61.5,🟡 MILD BULLISH,Medium Confidence
+ROUTE.NS,61.5,🟡 MILD BULLISH,Medium Confidence
+CESC.NS,61.3,🟡 MILD BULLISH,Medium Confidence
+MAXHEALTH.NS,61.2,🟡 MILD BULLISH,Medium Confidence
+SKFINDIA.NS,61.2,🟡 MILD BULLISH,Medium Confidence
+POLICYBZR.NS,60.6,🟡 MILD BULLISH,Medium Confidence
+HEROMOTOCO.NS,60.5,🟡 MILD BULLISH,Medium Confidence
+DEEPAKNTR.NS,60.4,🟡 MILD BULLISH,Medium Confidence
+MARICO.NS,60.3,🟡 MILD BULLISH,Medium Confidence
+NAVINFLUOR.NS,60.0,🟡 MILD BULLISH,Medium Confidence
+BAJFINANCE.NS,59.8,⚪ NEUTRAL,Medium Confidence
+NBCC.NS,59.7,⚪ NEUTRAL,Medium Confidence
+CAMS.NS,59.6,⚪ NEUTRAL,Medium Confidence
+CIPLA.NS,59.3,⚪ NEUTRAL,Medium Confidence
+IEX.NS,59.2,⚪ NEUTRAL,Medium Confidence
+JIOFIN.NS,59.2,⚪ NEUTRAL,Medium Confidence
+MANAPPURAM.NS,58.9,⚪ NEUTRAL,Medium Confidence
+AARTIIND.NS,58.8,⚪ NEUTRAL,Medium Confidence
+KAYNES.NS,58.8,⚪ NEUTRAL,Medium Confidence
+HDFCAMC.NS,58.7,⚪ NEUTRAL,Medium Confidence
+KPIL.NS,58.6,⚪ NEUTRAL,Medium Confidence
+ADANIENT.NS,58.6,⚪ NEUTRAL,Medium Confidence
+BAJAJFINSV.NS,58.5,⚪ NEUTRAL,Medium Confidence
+ACC.NS,58.4,⚪ NEUTRAL,Medium Confidence
+MMTC.NS,57.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SYNGENE.NS,57.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+IRCTC.NS,57.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
 NATCOPHARM.NS,57.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-JIOFIN.NS,57.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-IOC.NS,57.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-UPL.NS,56.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SAIL.NS,56.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-KEC.NS,56.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-INDHOTEL.NS,56.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-GUJFLUORO.NS,56.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-NIFTYBEES.NS,56.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-UTIAMC.NS,56.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TORNTPHARM.NS,56.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-HUDCO.NS,56.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-AJANTPHARM.NS,55.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-JSWSTEEL.NS,55.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ZYDUSLIFE.NS,55.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BLS.NS,55.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-HINDCOPPER.NS,55.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BHARTIARTL.NS,55.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BAJFINANCE.NS,55.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BANSALWIRE.NS,55.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SUZLON.NS,54.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-AFFLE.NS,54.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-DLF.NS,54.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-LT.NS,54.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TITAN.NS,54.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BRIGADE.NS,54.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-JINDALSTEL.NS,53.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-GAIL.NS,53.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TORNTPOWER.NS,53.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ASIANPAINT.NS,53.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BAJAJFINSV.NS,53.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-CUMMINSIND.NS,53.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SOLARINDS.NS,52.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TATATECH.NS,52.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TMCV.NS,52.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TATAELXSI.NS,52.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-INDIAMART.NS,52.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-EMAMILTD.NS,52.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-IOB.NS,52.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-COLPAL.NS,52.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-LTM.NS,52.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-IDEA.NS,51.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-IGL.NS,51.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BHARATFORG.NS,51.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SHRIRAMFIN.NS,51.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-LICI.NS,51.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SAPPHIRE.NS,51.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TIMKEN.NS,51.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-INDIGO.NS,51.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-LTIM.NS,51.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ATGL.NS,51.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-DIXON.NS,51.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ANGELONE.NS,51.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ABBOTINDIA.NS,51.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-PERSISTENT.NS,51.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-OIL.NS,50.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-DEVYANI.NS,50.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TATACOMM.NS,50.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-MGL.NS,50.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TATAPOWER.NS,50.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-HINDALCO.NS,50.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BDL.NS,50.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BIOCON.NS,50.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-IRFC.NS,49.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-PAYTM.NS,49.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-PNB.NS,49.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BALKRISIND.NS,49.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-NMDC.NS,49.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SYNGENE.NS,49.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ITC.NS,49.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BPCL.NS,49.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-COFORGE.NS,49.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-COALINDIA.NS,49.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-GRSE.NS,49.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-MAZDOCK.NS,49.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-HINDUNILVR.NS,49.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BEL.NS,49.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BOSCHLTD.NS,48.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ULTRACEMCO.NS,48.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TECHM.NS,48.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-JYOTHYLAB.NS,48.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-MOTHERSON.NS,48.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BAJAJHLDNG.NS,48.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BHARAT22ETF.NS,47.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-HDFCLIFE.NS,47.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-NATIONALUM.NS,47.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-NTPC.NS,47.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-NH.NS,47.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SONACOMS.NS,47.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BIKAJI.NS,47.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-RELIANCE.NS,47.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-M&M.NS,47.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-PRESTIGE.NS,47.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-FORTIS.NS,46.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-UBL.NS,46.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SHYAMMETL.NS,46.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-VEDL.NS,46.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BHEL.NS,46.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ETERNAL.NS,46.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-LEMONTREE.NS,46.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-GOLDBEES.NS,46.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-POWERGRID.NS,45.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-EIHOTEL.NS,45.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-LAURUSLABS.NS,44.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ALKYLAMINE.NS,44.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-MANKIND.NS,44.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BALAMINES.NS,44.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-VBL.NS,44.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-TRENT.NS,44.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-DELTACORP.NS,44.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-OBEROIRLTY.NS,43.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-NHPC.NS,43.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-APLAPOLLO.NS,43.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SHREECEM.NS,43.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SRF.NS,43.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BSE.NS,43.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-YESBANK.NS,42.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-ABB.NS,42.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-HAL.NS,42.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-AXISBANK.NS,42.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-PHOENIXLTD.NS,42.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-SIEMENS.NS,42.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-BANKBARODA.NS,42.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
-AUROPHARMA.NS,41.4,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
-KOTAKBANK.NS,41.3,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
-TATASTEEL.NS,40.4,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
-RADICO.NS,40.4,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
-LUPIN.NS,39.8,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
-DIVISLAB.NS,38.3,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
-SUNPHARMA.NS,34.9,MACRO CAUTION — US VIX elevated (22.0),High Confidence
-HDFCBANK.NS,31.9,MACRO CAUTION — US VIX elevated (22.0),High Confidence
-WIPRO.NS,31.6,MACRO CAUTION — US VIX elevated (22.0),High Confidence
-ICICIBANK.NS,30.4,MACRO CAUTION — US VIX elevated (22.0),High Confidence
-HCLTECH.NS,28.4,MACRO CAUTION — US VIX elevated (22.0),High Confidence
-INFY.NS,27.8,MACRO CAUTION — US VIX elevated (22.0),High Confidence
-TCS.NS,25.9,MACRO CAUTION — US VIX elevated (22.0),High Confidence
-SBIN.NS,25.5,MACRO CAUTION — US VIX elevated (22.0),High Confidence
+BHARTIARTL.NS,57.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TMPV.NS,57.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+UPL.NS,57.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+GAIL.NS,57.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SHRIRAMFIN.NS,57.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+UTIAMC.NS,57.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+NAM-INDIA.NS,57.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+DLF.NS,57.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+PDRP.NS,56.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TITAN.NS,56.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TATAELXSI.NS,56.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+NIFTYBEES.NS,56.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+NAUKRI.NS,56.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+LTM.NS,56.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TMCV.NS,56.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SOLARINDS.NS,55.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+KEC.NS,55.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+HUDCO.NS,55.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+PIDILITIND.NS,55.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ZYDUSLIFE.NS,55.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+AJANTPHARM.NS,55.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+INDHOTEL.NS,55.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+AFFLE.NS,55.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+HINDALCO.NS,54.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BHARATFORG.NS,54.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BRIGADE.NS,54.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+MOTHERSON.NS,54.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+EMAMILTD.NS,54.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+DIXON.NS,54.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+JINDALSTEL.NS,54.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+IOB.NS,54.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+APOLLOHOSP.NS,54.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ASIANPAINT.NS,54.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SAPPHIRE.NS,54.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TORNTPHARM.NS,54.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SPICEJET.NS,54.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+OIL.NS,54.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+IGL.NS,53.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+MRPL.NS,53.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BIOCON.NS,53.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+GRSE.NS,53.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BHARAT22ETF.NS,53.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+LT.NS,53.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BANSALWIRE.NS,53.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SUZLON.NS,53.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+RELIANCE.NS,53.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+CUMMINSIND.NS,53.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ANGELONE.NS,52.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ABBOTINDIA.NS,52.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+PAYTM.NS,52.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+COLPAL.NS,52.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+LICI.NS,52.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+JSWSTEEL.NS,52.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+INDIAMART.NS,51.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ULTRACEMCO.NS,51.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+INDIGO.NS,51.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+LTIM.NS,51.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+PERSISTENT.NS,51.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+DEVYANI.NS,51.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BHEL.NS,51.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+UBL.NS,51.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+PNB.NS,50.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+MAZDOCK.NS,50.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ATGL.NS,50.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+KIMS.NS,50.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+COALINDIA.NS,50.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BDL.NS,50.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BOSCHLTD.NS,50.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+PRESTIGE.NS,50.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+IDEA.NS,50.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TIMKEN.NS,50.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+COFORGE.NS,50.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SAIL.NS,50.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+M&M.NS,50.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+NMDC.NS,49.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+AXISBANK.NS,49.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TATATECH.NS,49.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+NTPC.NS,49.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BERGEPAINT.NS,49.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BSE.NS,49.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TORNTPOWER.NS,49.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ABB.NS,49.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+VBL.NS,49.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TATAPOWER.NS,49.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+DELTACORP.NS,49.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+DMART.NS,49.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+NH.NS,49.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+HDFCLIFE.NS,49.2,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+COCHINSHIP.NS,49.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SHREECEM.NS,49.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+LEMONTREE.NS,48.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+HINDUNILVR.NS,48.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ETERNAL.NS,48.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+JYOTHYLAB.NS,48.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BAJAJHLDNG.NS,48.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BEL.NS,48.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+MGL.NS,48.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BLS.NS,47.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+EIHOTEL.NS,47.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SHYAMMETL.NS,47.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+IRFC.NS,47.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+VEDL.NS,47.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+MTARTECH.NS,47.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+POWERGRID.NS,47.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+FORTIS.NS,47.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+OBEROIRLTY.NS,47.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BPCL.NS,47.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BIKAJI.NS,46.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SONACOMS.NS,46.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BALAMINES.NS,46.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ALKYLAMINE.NS,46.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+GOLDBEES.NS,46.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TATACOMM.NS,46.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TIINDIA.NS,46.0,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TATASTEEL.NS,45.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+NATIONALUM.NS,45.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BALKRISIND.NS,45.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+ITC.NS,45.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+SIEMENS.NS,45.4,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+PHOENIXLTD.NS,44.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+LUPIN.NS,44.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+NHPC.NS,44.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+MANKIND.NS,44.5,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+RADICO.NS,44.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+KOTAKBANK.NS,44.3,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+TRENT.NS,43.7,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+LAURUSLABS.NS,42.9,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+BANKBARODA.NS,42.8,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+YESBANK.NS,42.6,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+WIPRO.NS,42.1,MACRO CAUTION — US VIX elevated (22.0),Low Confidence
+HAL.NS,41.8,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
+SRF.NS,41.3,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
+SUNPHARMA.NS,40.0,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
+HCLTECH.NS,38.8,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
+DIVISLAB.NS,37.3,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
+APLAPOLLO.NS,36.9,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
+SBIN.NS,36.4,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
+ICICIBANK.NS,35.4,MACRO CAUTION — US VIX elevated (22.0),Medium Confidence
+HDFCBANK.NS,34.7,MACRO CAUTION — US VIX elevated (22.0),High Confidence
+TCS.NS,34.0,MACRO CAUTION — US VIX elevated (22.0),High Confidence
+INFY.NS,32.4,MACRO CAUTION — US VIX elevated (22.0),High Confidence
