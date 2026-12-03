@@ -1,206 +1,211 @@
 ticker,up_probability,signal,confidence
-ABCAPITAL.NS,63.9,🟡 MILD BULLISH,Medium Confidence
-BHARTIARTL.NS,63.5,🟡 MILD BULLISH,Medium Confidence
-FORTIS.NS,63.5,🟡 MILD BULLISH,Medium Confidence
-BRIGADE.NS,63.0,🟡 MILD BULLISH,Medium Confidence
-TATACOMM.NS,62.5,🟡 MILD BULLISH,Medium Confidence
-TMCV.NS,62.2,🟡 MILD BULLISH,Medium Confidence
-HDFCAMC.NS,61.9,🟡 MILD BULLISH,Medium Confidence
+FORTIS.NS,63.9,🟡 MILD BULLISH,Medium Confidence
+BHARTIARTL.NS,63.3,🟡 MILD BULLISH,Medium Confidence
+LODHA.NS,63.2,🟡 MILD BULLISH,Medium Confidence
+SHREECEM.NS,62.5,🟡 MILD BULLISH,Medium Confidence
+ULTRACEMCO.NS,61.8,🟡 MILD BULLISH,Medium Confidence
+JSWSTEEL.NS,61.7,🟡 MILD BULLISH,Medium Confidence
 PRESTIGE.NS,61.7,🟡 MILD BULLISH,Medium Confidence
-ULTRACEMCO.NS,61.6,🟡 MILD BULLISH,Medium Confidence
-TITAN.NS,61.5,🟡 MILD BULLISH,Medium Confidence
-TIINDIA.NS,61.2,🟡 MILD BULLISH,Medium Confidence
+VBL.NS,61.4,🟡 MILD BULLISH,Medium Confidence
+ABCAPITAL.NS,61.1,🟡 MILD BULLISH,Medium Confidence
 NATIONALUM.NS,61.1,🟡 MILD BULLISH,Medium Confidence
-HINDPETRO.NS,60.9,🟡 MILD BULLISH,Medium Confidence
-BIOCON.NS,60.7,🟡 MILD BULLISH,Medium Confidence
-DLF.NS,60.6,🟡 MILD BULLISH,Medium Confidence
-BAJAJFINSV.NS,60.3,🟡 MILD BULLISH,Medium Confidence
-SHREECEM.NS,60.1,🟡 MILD BULLISH,Medium Confidence
-LODHA.NS,60.1,🟡 MILD BULLISH,Medium Confidence
-LAURUSLABS.NS,60.0,⚪ NEUTRAL,Medium Confidence
-NYKAA.NS,59.8,⚪ NEUTRAL,Medium Confidence
-OIL.NS,59.7,⚪ NEUTRAL,Medium Confidence
-ZYDUSLIFE.NS,59.6,⚪ NEUTRAL,Medium Confidence
-NESTLEIND.NS,59.6,⚪ NEUTRAL,Medium Confidence
-JSWSTEEL.NS,59.5,⚪ NEUTRAL,Medium Confidence
-POWERGRID.NS,59.4,⚪ NEUTRAL,Medium Confidence
-BRITANNIA.NS,59.3,⚪ NEUTRAL,Medium Confidence
-UBL.NS,59.3,⚪ NEUTRAL,Medium Confidence
-NTPC.NS,59.1,⚪ NEUTRAL,Medium Confidence
-UPL.NS,59.0,⚪ NEUTRAL,Medium Confidence
-ALKEM.NS,58.9,⚪ NEUTRAL,Medium Confidence
-JINDALSTEL.NS,58.8,⚪ NEUTRAL,Medium Confidence
-LT.NS,58.6,⚪ NEUTRAL,Medium Confidence
-DIXON.NS,58.6,⚪ NEUTRAL,Medium Confidence
-HDFCLIFE.NS,58.5,⚪ NEUTRAL,Medium Confidence
-ETERNAL.NS,58.0,⚪ NEUTRAL,Medium Confidence
-MON100.NS,58.0,⚪ NEUTRAL,Medium Confidence
-ITC.NS,57.9,⚪ NEUTRAL,Low Confidence
-GODREJPROP.NS,57.9,⚪ NEUTRAL,Low Confidence
-CESC.NS,57.8,⚪ NEUTRAL,Low Confidence
-AMBER.NS,57.8,⚪ NEUTRAL,Low Confidence
-JYOTHYLAB.NS,57.7,⚪ NEUTRAL,Low Confidence
-COFORGE.NS,57.7,⚪ NEUTRAL,Low Confidence
+DLF.NS,61.1,🟡 MILD BULLISH,Medium Confidence
+ZENSARTECH.NS,61.1,🟡 MILD BULLISH,Medium Confidence
+NTPC.NS,61.0,🟡 MILD BULLISH,Medium Confidence
+TIMKEN.NS,60.7,🟡 MILD BULLISH,Medium Confidence
+BAJAJFINSV.NS,60.6,🟡 MILD BULLISH,Medium Confidence
+TATACOMM.NS,60.3,🟡 MILD BULLISH,Medium Confidence
+BIOCON.NS,60.2,🟡 MILD BULLISH,Medium Confidence
+TMCV.NS,60.0,⚪ NEUTRAL,Medium Confidence
+BRIGADE.NS,59.8,⚪ NEUTRAL,Medium Confidence
+DMART.NS,59.6,⚪ NEUTRAL,Medium Confidence
+OIL.NS,59.6,⚪ NEUTRAL,Medium Confidence
+CAMS.NS,59.6,⚪ NEUTRAL,Medium Confidence
+JIOFIN.NS,59.5,⚪ NEUTRAL,Medium Confidence
+HEROMOTOCO.NS,59.4,⚪ NEUTRAL,Medium Confidence
+LICI.NS,59.3,⚪ NEUTRAL,Medium Confidence
+ALKEM.NS,59.2,⚪ NEUTRAL,Medium Confidence
+DIXON.NS,59.2,⚪ NEUTRAL,Medium Confidence
+POWERGRID.NS,59.1,⚪ NEUTRAL,Medium Confidence
+HDFCAMC.NS,59.0,⚪ NEUTRAL,Medium Confidence
+JYOTHYLAB.NS,58.9,⚪ NEUTRAL,Medium Confidence
+TITAN.NS,58.7,⚪ NEUTRAL,Medium Confidence
+LTM.NS,58.7,⚪ NEUTRAL,Medium Confidence
+NMDC.NS,58.5,⚪ NEUTRAL,Medium Confidence
+ETERNAL.NS,58.4,⚪ NEUTRAL,Medium Confidence
+HDFCLIFE.NS,58.4,⚪ NEUTRAL,Medium Confidence
+BHARATFORG.NS,58.3,⚪ NEUTRAL,Medium Confidence
+DRREDDY.NS,58.2,⚪ NEUTRAL,Medium Confidence
+MON100.NS,58.2,⚪ NEUTRAL,Medium Confidence
+SUZLON.NS,58.1,⚪ NEUTRAL,Medium Confidence
+COFORGE.NS,58.0,⚪ NEUTRAL,Low Confidence
+LT.NS,57.9,⚪ NEUTRAL,Low Confidence
+NYKAA.NS,57.8,⚪ NEUTRAL,Low Confidence
+TATAELXSI.NS,57.8,⚪ NEUTRAL,Low Confidence
+TATATECH.NS,57.7,⚪ NEUTRAL,Low Confidence
+CIPLA.NS,57.7,⚪ NEUTRAL,Low Confidence
 PERSISTENT.NS,57.7,⚪ NEUTRAL,Low Confidence
-HINDZINC.NS,57.6,⚪ NEUTRAL,Low Confidence
-TATAELXSI.NS,57.5,⚪ NEUTRAL,Low Confidence
-SUZLON.NS,57.5,⚪ NEUTRAL,Low Confidence
-DATAPATTNS.NS,57.4,⚪ NEUTRAL,Low Confidence
-SIEMENS.NS,57.4,⚪ NEUTRAL,Low Confidence
+GODREJPROP.NS,57.6,⚪ NEUTRAL,Low Confidence
+NHPC.NS,57.6,⚪ NEUTRAL,Low Confidence
+UPL.NS,57.6,⚪ NEUTRAL,Low Confidence
+JINDALSTEL.NS,57.5,⚪ NEUTRAL,Low Confidence
+NATCOPHARM.NS,57.4,⚪ NEUTRAL,Low Confidence
 ABBOTINDIA.NS,57.4,⚪ NEUTRAL,Low Confidence
-BHARATFORG.NS,57.3,⚪ NEUTRAL,Low Confidence
-SJVN.NS,57.3,⚪ NEUTRAL,Low Confidence
-BEL.NS,57.2,⚪ NEUTRAL,Low Confidence
-CUMMINSIND.NS,57.2,⚪ NEUTRAL,Low Confidence
-MOTHERSON.NS,57.2,⚪ NEUTRAL,Low Confidence
-PIDILITIND.NS,57.1,⚪ NEUTRAL,Low Confidence
-CIPLA.NS,57.1,⚪ NEUTRAL,Low Confidence
-NATCOPHARM.NS,57.1,⚪ NEUTRAL,Low Confidence
-BDL.NS,57.0,⚪ NEUTRAL,Low Confidence
-TIMKEN.NS,57.0,⚪ NEUTRAL,Low Confidence
-IOC.NS,56.9,⚪ NEUTRAL,Low Confidence
-EASEMYTRIP.NS,56.8,⚪ NEUTRAL,Low Confidence
-RELIANCE.NS,56.8,⚪ NEUTRAL,Low Confidence
-RADICO.NS,56.7,⚪ NEUTRAL,Low Confidence
-TATACONSUM.NS,56.7,⚪ NEUTRAL,Low Confidence
-DEVYANI.NS,56.7,⚪ NEUTRAL,Low Confidence
+IOC.NS,57.3,⚪ NEUTRAL,Low Confidence
+VEDL.NS,57.3,⚪ NEUTRAL,Low Confidence
+BDL.NS,57.2,⚪ NEUTRAL,Low Confidence
+BEL.NS,57.1,⚪ NEUTRAL,Low Confidence
+SAPPHIRE.NS,57.1,⚪ NEUTRAL,Low Confidence
+EASEMYTRIP.NS,57.1,⚪ NEUTRAL,Low Confidence
+OBEROIRLTY.NS,57.0,⚪ NEUTRAL,Low Confidence
+KPIL.NS,57.0,⚪ NEUTRAL,Low Confidence
+NESTLEIND.NS,57.0,⚪ NEUTRAL,Low Confidence
+SUNPHARMA.NS,57.0,⚪ NEUTRAL,Low Confidence
+PIDILITIND.NS,56.9,⚪ NEUTRAL,Low Confidence
+SYNGENE.NS,56.8,⚪ NEUTRAL,Low Confidence
+MARUTI.NS,56.8,⚪ NEUTRAL,Low Confidence
+SCHAEFFLER.NS,56.8,⚪ NEUTRAL,Low Confidence
 KIMS.NS,56.7,⚪ NEUTRAL,Low Confidence
-ANGELONE.NS,56.7,⚪ NEUTRAL,Low Confidence
-PHOENIXLTD.NS,56.6,⚪ NEUTRAL,Low Confidence
-VEDL.NS,56.5,⚪ NEUTRAL,Low Confidence
-MARICO.NS,56.5,⚪ NEUTRAL,Low Confidence
-VINATIORGA.NS,56.5,⚪ NEUTRAL,Low Confidence
-ADANIENT.NS,56.4,⚪ NEUTRAL,Low Confidence
-JIOFIN.NS,56.4,⚪ NEUTRAL,Low Confidence
-SUNPHARMA.NS,56.3,⚪ NEUTRAL,Low Confidence
-ITBEES.NS,56.3,⚪ NEUTRAL,Low Confidence
-MAZDOCK.NS,56.3,⚪ NEUTRAL,Low Confidence
-DABUR.NS,56.3,⚪ NEUTRAL,Low Confidence
-KPIL.NS,56.2,⚪ NEUTRAL,Low Confidence
-ABB.NS,56.1,⚪ NEUTRAL,Low Confidence
+AARTIIND.NS,56.7,⚪ NEUTRAL,Low Confidence
+BAJFINANCE.NS,56.6,⚪ NEUTRAL,Low Confidence
+ITBEES.NS,56.6,⚪ NEUTRAL,Low Confidence
+SOLARINDS.NS,56.6,⚪ NEUTRAL,Low Confidence
+ONGC.NS,56.5,⚪ NEUTRAL,Low Confidence
+LAURUSLABS.NS,56.4,⚪ NEUTRAL,Low Confidence
+AMBER.NS,56.2,⚪ NEUTRAL,Low Confidence
+WESTLIFE.NS,56.2,⚪ NEUTRAL,Low Confidence
+IRFC.NS,56.2,⚪ NEUTRAL,Low Confidence
+ITC.NS,56.1,⚪ NEUTRAL,Low Confidence
+UBL.NS,56.1,⚪ NEUTRAL,Low Confidence
+ATGL.NS,56.1,⚪ NEUTRAL,Low Confidence
+LUPIN.NS,56.1,⚪ NEUTRAL,Low Confidence
+MGL.NS,56.1,⚪ NEUTRAL,Low Confidence
+SIEMENS.NS,56.0,⚪ NEUTRAL,Low Confidence
+TATACONSUM.NS,56.0,⚪ NEUTRAL,Low Confidence
 ADANIPOWER.NS,56.0,⚪ NEUTRAL,Low Confidence
-ONGC.NS,56.0,⚪ NEUTRAL,Low Confidence
-SUNTV.NS,55.9,⚪ NEUTRAL,Low Confidence
-TATATECH.NS,55.9,⚪ NEUTRAL,Low Confidence
-M&M.NS,55.8,⚪ NEUTRAL,Low Confidence
-ATGL.NS,55.8,⚪ NEUTRAL,Low Confidence
+MOTHERSON.NS,55.9,⚪ NEUTRAL,Low Confidence
+ROUTE.NS,55.8,⚪ NEUTRAL,Low Confidence
+SILVERBEES.NS,55.8,⚪ NEUTRAL,Low Confidence
 UTIAMC.NS,55.7,⚪ NEUTRAL,Low Confidence
-ROUTE.NS,55.7,⚪ NEUTRAL,Low Confidence
-DRREDDY.NS,55.7,⚪ NEUTRAL,Low Confidence
-IRCTC.NS,55.6,⚪ NEUTRAL,Low Confidence
-SONACOMS.NS,55.6,⚪ NEUTRAL,Low Confidence
-IDEA.NS,55.5,⚪ NEUTRAL,Low Confidence
-MUTHOOTFIN.NS,55.4,⚪ NEUTRAL,Low Confidence
-NAUKRI.NS,55.4,⚪ NEUTRAL,Low Confidence
-GODREJCP.NS,55.3,⚪ NEUTRAL,Low Confidence
-SHRIRAMFIN.NS,55.2,⚪ NEUTRAL,Low Confidence
+MARICO.NS,55.7,⚪ NEUTRAL,Low Confidence
+ADANIENT.NS,55.6,⚪ NEUTRAL,Low Confidence
+EICHERMOT.NS,55.5,⚪ NEUTRAL,Low Confidence
+RADICO.NS,55.3,⚪ NEUTRAL,Low Confidence
+HINDALCO.NS,55.3,⚪ NEUTRAL,Low Confidence
+MRPL.NS,55.2,⚪ NEUTRAL,Low Confidence
 BALAMINES.NS,55.2,⚪ NEUTRAL,Low Confidence
-NBCC.NS,55.2,⚪ NEUTRAL,Low Confidence
-NMDC.NS,55.2,⚪ NEUTRAL,Low Confidence
-SILVERBEES.NS,55.1,⚪ NEUTRAL,Low Confidence
-LTIM.NS,55.1,⚪ NEUTRAL,Low Confidence
-ACC.NS,55.1,⚪ NEUTRAL,Low Confidence
-BPCL.NS,55.0,⚪ NEUTRAL,Low Confidence
-BAJFINANCE.NS,55.0,⚪ NEUTRAL,Low Confidence
-HDFCBANK.NS,55.0,⚪ NEUTRAL,Low Confidence
-MRPL.NS,54.9,⚪ NEUTRAL,Low Confidence
-COALINDIA.NS,54.9,⚪ NEUTRAL,Low Confidence
-APOLLOHOSP.NS,54.8,⚪ NEUTRAL,Low Confidence
-OBEROIRLTY.NS,54.8,⚪ NEUTRAL,Low Confidence
-SOLARINDS.NS,54.6,⚪ NEUTRAL,Low Confidence
-MANKIND.NS,54.6,⚪ NEUTRAL,Low Confidence
-HAVELLS.NS,54.6,⚪ NEUTRAL,Low Confidence
-MAXHEALTH.NS,54.5,⚪ NEUTRAL,Low Confidence
-IRCON.NS,54.5,⚪ NEUTRAL,Low Confidence
+SHRIRAMFIN.NS,55.2,⚪ NEUTRAL,Low Confidence
+COLPAL.NS,55.1,⚪ NEUTRAL,Low Confidence
+NAUKRI.NS,55.0,⚪ NEUTRAL,Low Confidence
+TIINDIA.NS,55.0,⚪ NEUTRAL,Low Confidence
+ADANIGREEN.NS,55.0,⚪ NEUTRAL,Low Confidence
+ANGELONE.NS,54.9,⚪ NEUTRAL,Low Confidence
+HAVELLS.NS,54.9,⚪ NEUTRAL,Low Confidence
+VINATIORGA.NS,54.8,⚪ NEUTRAL,Low Confidence
+RELIANCE.NS,54.7,⚪ NEUTRAL,Low Confidence
+M&M.NS,54.7,⚪ NEUTRAL,Low Confidence
+GRSE.NS,54.7,⚪ NEUTRAL,Low Confidence
+LTIM.NS,54.7,⚪ NEUTRAL,Low Confidence
+ACC.NS,54.6,⚪ NEUTRAL,Low Confidence
+DEVYANI.NS,54.6,⚪ NEUTRAL,Low Confidence
+COALINDIA.NS,54.5,⚪ NEUTRAL,Low Confidence
+MANKIND.NS,54.5,⚪ NEUTRAL,Low Confidence
+SUNTV.NS,54.5,⚪ NEUTRAL,Low Confidence
+APLAPOLLO.NS,54.5,⚪ NEUTRAL,Low Confidence
 LEMONTREE.NS,54.4,⚪ NEUTRAL,Low Confidence
-HEROMOTOCO.NS,54.4,⚪ NEUTRAL,Low Confidence
-ADANIPORTS.NS,54.3,⚪ NEUTRAL,Low Confidence
-BSE.NS,54.3,⚪ NEUTRAL,Low Confidence
 DEEPAKNTR.NS,54.3,⚪ NEUTRAL,Low Confidence
-RVNL.NS,54.2,⚪ NEUTRAL,Low Confidence
+BSE.NS,54.2,⚪ NEUTRAL,Low Confidence
+KEC.NS,54.2,⚪ NEUTRAL,Low Confidence
 HOMEFIRST.NS,54.1,⚪ NEUTRAL,Low Confidence
-ADANIGREEN.NS,54.1,⚪ NEUTRAL,Low Confidence
-MGL.NS,54.1,⚪ NEUTRAL,Low Confidence
-WESTLIFE.NS,54.1,⚪ NEUTRAL,Low Confidence
 BALKRISIND.NS,54.1,⚪ NEUTRAL,Low Confidence
-COLPAL.NS,54.0,⚪ NEUTRAL,Low Confidence
-SHYAMMETL.NS,54.0,⚪ NEUTRAL,Low Confidence
-EICHERMOT.NS,54.0,⚪ NEUTRAL,Low Confidence
-SAPPHIRE.NS,53.9,⚪ NEUTRAL,Low Confidence
-KEC.NS,53.9,⚪ NEUTRAL,Low Confidence
+IDEA.NS,54.0,⚪ NEUTRAL,Low Confidence
+IGL.NS,54.0,⚪ NEUTRAL,Low Confidence
+DABUR.NS,54.0,⚪ NEUTRAL,Low Confidence
+BPCL.NS,53.9,⚪ NEUTRAL,Low Confidence
+SONACOMS.NS,53.9,⚪ NEUTRAL,Low Confidence
+PAYTM.NS,53.9,⚪ NEUTRAL,Low Confidence
+DATAPATTNS.NS,53.9,⚪ NEUTRAL,Low Confidence
+SJVN.NS,53.9,⚪ NEUTRAL,Low Confidence
 HAL.NS,53.8,⚪ NEUTRAL,Low Confidence
-HINDALCO.NS,53.7,⚪ NEUTRAL,Low Confidence
-SPICEJET.NS,53.7,⚪ NEUTRAL,Low Confidence
+BOSCHLTD.NS,53.8,⚪ NEUTRAL,Low Confidence
 SKFINDIA.NS,53.7,⚪ NEUTRAL,Low Confidence
-IEX.NS,53.6,⚪ NEUTRAL,Low Confidence
-NH.NS,53.5,⚪ NEUTRAL,Low Confidence
-ASIANPAINT.NS,53.3,⚪ NEUTRAL,Low Confidence
-BOSCHLTD.NS,53.2,⚪ NEUTRAL,Low Confidence
-EMAMILTD.NS,53.1,⚪ NEUTRAL,Low Confidence
-NHPC.NS,53.1,⚪ NEUTRAL,Low Confidence
-AJANTPHARM.NS,53.0,⚪ NEUTRAL,Low Confidence
-PAGEIND.NS,53.0,⚪ NEUTRAL,Low Confidence
-VOLTAS.NS,52.9,⚪ NEUTRAL,Low Confidence
-VBL.NS,52.8,⚪ NEUTRAL,Low Confidence
-GRSE.NS,52.5,⚪ NEUTRAL,Low Confidence
-TRENT.NS,52.5,⚪ NEUTRAL,Low Confidence
-HINDUNILVR.NS,52.5,⚪ NEUTRAL,Low Confidence
-IOB.NS,52.1,⚪ NEUTRAL,Low Confidence
-AFFLE.NS,52.0,⚪ NEUTRAL,Low Confidence
-PAYTM.NS,51.9,⚪ NEUTRAL,Low Confidence
-DIVISLAB.NS,51.9,⚪ NEUTRAL,Low Confidence
-POLICYBZR.NS,51.9,⚪ NEUTRAL,Low Confidence
-INDHOTEL.NS,51.8,⚪ NEUTRAL,Low Confidence
-EIHOTEL.NS,51.8,⚪ NEUTRAL,Low Confidence
-HUDCO.NS,51.7,⚪ NEUTRAL,Low Confidence
-GOLDBEES.NS,51.6,⚪ NEUTRAL,Low Confidence
+CUMMINSIND.NS,53.6,⚪ NEUTRAL,Low Confidence
+IIFL.NS,53.4,⚪ NEUTRAL,Low Confidence
+ADANIPORTS.NS,53.3,⚪ NEUTRAL,Low Confidence
+ZYDUSLIFE.NS,53.3,⚪ NEUTRAL,Low Confidence
+IRCON.NS,53.2,⚪ NEUTRAL,Low Confidence
+MAXHEALTH.NS,53.2,⚪ NEUTRAL,Low Confidence
+PAGEIND.NS,53.2,⚪ NEUTRAL,Low Confidence
+TORNTPOWER.NS,53.1,⚪ NEUTRAL,Low Confidence
+ASIANPAINT.NS,53.1,⚪ NEUTRAL,Low Confidence
+NH.NS,53.1,⚪ NEUTRAL,Low Confidence
+BHEL.NS,53.0,⚪ NEUTRAL,Low Confidence
+HINDUNILVR.NS,52.8,⚪ NEUTRAL,Low Confidence
+TRENT.NS,52.8,⚪ NEUTRAL,Low Confidence
+MAZDOCK.NS,52.8,⚪ NEUTRAL,Low Confidence
+AJANTPHARM.NS,52.7,⚪ NEUTRAL,Low Confidence
+NBCC.NS,52.7,⚪ NEUTRAL,Low Confidence
+SPICEJET.NS,52.6,⚪ NEUTRAL,Low Confidence
+RVNL.NS,52.6,⚪ NEUTRAL,Low Confidence
+CESC.NS,52.5,⚪ NEUTRAL,Low Confidence
+GODREJCP.NS,52.4,⚪ NEUTRAL,Low Confidence
+BRITANNIA.NS,52.2,⚪ NEUTRAL,Low Confidence
+EIHOTEL.NS,52.1,⚪ NEUTRAL,Low Confidence
+CHOLAFIN.NS,52.1,⚪ NEUTRAL,Low Confidence
+AUROPHARMA.NS,52.1,⚪ NEUTRAL,Low Confidence
+INDHOTEL.NS,52.1,⚪ NEUTRAL,Low Confidence
+BAJAJHLDNG.NS,52.0,⚪ NEUTRAL,Low Confidence
+KAYNES.NS,52.0,⚪ NEUTRAL,Low Confidence
+TMPV.NS,51.8,⚪ NEUTRAL,Low Confidence
+INDIGO.NS,51.7,⚪ NEUTRAL,Low Confidence
+TATAPOWER.NS,51.7,⚪ NEUTRAL,Low Confidence
 FIVESTAR.NS,51.6,⚪ NEUTRAL,Low Confidence
-AXISBANK.NS,51.1,⚪ NEUTRAL,Low Confidence
-SCHAEFFLER.NS,51.0,⚪ NEUTRAL,Low Confidence
-WIPRO.NS,50.8,⚪ NEUTRAL,Low Confidence
-LUPIN.NS,50.7,⚪ NEUTRAL,Low Confidence
-KAYNES.NS,50.7,⚪ NEUTRAL,Low Confidence
-BAJAJHLDNG.NS,50.7,⚪ NEUTRAL,Low Confidence
-INDIGO.NS,50.6,⚪ NEUTRAL,Low Confidence
+DELTACORP.NS,51.6,⚪ NEUTRAL,Low Confidence
+PHOENIXLTD.NS,51.6,⚪ NEUTRAL,Low Confidence
+BAJAJ-AUTO.NS,51.4,⚪ NEUTRAL,Low Confidence
+GOLDBEES.NS,51.4,⚪ NEUTRAL,Low Confidence
+SAIL.NS,51.2,⚪ NEUTRAL,Low Confidence
+YESBANK.NS,51.1,⚪ NEUTRAL,Low Confidence
+ABB.NS,51.0,⚪ NEUTRAL,Low Confidence
+HDFCBANK.NS,50.9,⚪ NEUTRAL,Low Confidence
+POLICYBZR.NS,50.8,⚪ NEUTRAL,Low Confidence
+BLUESTARCO.NS,50.6,⚪ NEUTRAL,Low Confidence
 OLAELEC.NS,50.5,⚪ NEUTRAL,Low Confidence
+IOB.NS,50.4,⚪ NEUTRAL,Low Confidence
 GAIL.NS,50.4,⚪ NEUTRAL,Low Confidence
-HCLTECH.NS,50.3,⚪ NEUTRAL,Low Confidence
-BLUESTARCO.NS,50.3,⚪ NEUTRAL,Low Confidence
-MARUTI.NS,50.2,⚪ NEUTRAL,Low Confidence
-TMPV.NS,50.2,⚪ NEUTRAL,Low Confidence
 NAVINFLUOR.NS,50.2,⚪ NEUTRAL,Low Confidence
-TATAPOWER.NS,50.2,⚪ NEUTRAL,Low Confidence
-IIFL.NS,50.1,⚪ NEUTRAL,Low Confidence
-NAM-INDIA.NS,50.0,⚪ NEUTRAL,Low Confidence
-BLS.NS,49.9,⚪ NEUTRAL,Low Confidence
-TORNTPOWER.NS,49.8,⚪ NEUTRAL,Low Confidence
-TANLA.NS,49.8,⚪ NEUTRAL,Low Confidence
-BHEL.NS,49.7,⚪ NEUTRAL,Low Confidence
-INDUSINDBK.NS,49.6,⚪ NEUTRAL,Low Confidence
-MINDAIND.NS,49.6,⚪ NEUTRAL,Low Confidence
-INFY.NS,49.3,⚪ NEUTRAL,Low Confidence
-APLAPOLLO.NS,48.5,⚪ NEUTRAL,Low Confidence
-TORNTPHARM.NS,48.5,⚪ NEUTRAL,Low Confidence
-YESBANK.NS,48.4,⚪ NEUTRAL,Low Confidence
-PDRP.NS,48.2,⚪ NEUTRAL,Low Confidence
-BAJAJ-AUTO.NS,48.0,⚪ NEUTRAL,Low Confidence
-DELTACORP.NS,47.6,⚪ NEUTRAL,Low Confidence
-KOTAKBANK.NS,47.2,⚪ NEUTRAL,Low Confidence
+INDUSINDBK.NS,50.0,⚪ NEUTRAL,Low Confidence
+MINDAIND.NS,49.9,⚪ NEUTRAL,Low Confidence
+VOLTAS.NS,49.9,⚪ NEUTRAL,Low Confidence
+HUDCO.NS,49.7,⚪ NEUTRAL,Low Confidence
+TATASTEEL.NS,49.7,⚪ NEUTRAL,Low Confidence
+MUTHOOTFIN.NS,49.7,⚪ NEUTRAL,Low Confidence
+COCHINSHIP.NS,49.5,⚪ NEUTRAL,Low Confidence
+JPPOWER.NS,48.9,⚪ NEUTRAL,Low Confidence
+TORNTPHARM.NS,48.8,⚪ NEUTRAL,Low Confidence
+KOTAKBANK.NS,48.8,⚪ NEUTRAL,Low Confidence
+IEX.NS,48.5,⚪ NEUTRAL,Low Confidence
+PDRP.NS,48.4,⚪ NEUTRAL,Low Confidence
+APOLLOHOSP.NS,48.4,⚪ NEUTRAL,Low Confidence
+GRANULES.NS,48.0,⚪ NEUTRAL,Low Confidence
+MTARTECH.NS,47.3,⚪ NEUTRAL,Low Confidence
 BANKBARODA.NS,46.9,⚪ NEUTRAL,Low Confidence
-JPPOWER.NS,46.8,⚪ NEUTRAL,Low Confidence
-MTARTECH.NS,46.7,⚪ NEUTRAL,Low Confidence
-MASTEK.NS,46.3,⚪ NEUTRAL,Low Confidence
-ADANIENSOL.NS,46.3,⚪ NEUTRAL,Low Confidence
-IPCALAB.NS,45.9,⚪ NEUTRAL,Low Confidence
-ICICIBANK.NS,45.9,⚪ NEUTRAL,Low Confidence
-GRANULES.NS,45.9,⚪ NEUTRAL,Low Confidence
+MASTEK.NS,46.6,⚪ NEUTRAL,Low Confidence
 BANSALWIRE.NS,45.8,⚪ NEUTRAL,Low Confidence
+AXISBANK.NS,45.8,⚪ NEUTRAL,Low Confidence
+HINDCOPPER.NS,45.7,⚪ NEUTRAL,Low Confidence
+EMAMILTD.NS,45.7,⚪ NEUTRAL,Low Confidence
+IPCALAB.NS,45.6,⚪ NEUTRAL,Low Confidence
 MPHASIS.NS,45.5,⚪ NEUTRAL,Low Confidence
-HINDCOPPER.NS,45.4,⚪ NEUTRAL,Low Confidence
+DIVISLAB.NS,45.3,⚪ NEUTRAL,Low Confidence
+INDIAMART.NS,45.0,⚪ NEUTRAL,Low Confidence
 BHARAT22ETF.NS,44.8,⚪ NEUTRAL,Low Confidence
-INDIAMART.NS,44.7,⚪ NEUTRAL,Low Confidence
-SAIL.NS,42.9,⚪ NEUTRAL,Low Confidence
-TCS.NS,42.6,⚪ NEUTRAL,Low Confidence
-TATASTEEL.NS,41.3,🟠 MILD BEARISH,Medium Confidence
-PNB.NS,40.0,🟠 MILD BEARISH,Medium Confidence
-SBIN.NS,39.8,🟠 MILD BEARISH,Medium Confidence
+HINDZINC.NS,44.7,⚪ NEUTRAL,Low Confidence
+PNB.NS,44.1,⚪ NEUTRAL,Low Confidence
+ICICIBANK.NS,43.9,⚪ NEUTRAL,Low Confidence
+WIPRO.NS,41.9,🟠 MILD BEARISH,Medium Confidence
+SBIN.NS,41.5,🟠 MILD BEARISH,Medium Confidence
+ADANIENSOL.NS,40.4,🟠 MILD BEARISH,Medium Confidence
+HCLTECH.NS,40.4,🟠 MILD BEARISH,Medium Confidence
+INFY.NS,40.0,🟠 MILD BEARISH,Medium Confidence
+TCS.NS,37.2,🟠 MILD BEARISH,Medium Confidence
