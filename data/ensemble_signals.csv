@@ -1,216 +1,218 @@
 ticker,ensemble_probability,xgb_prob,lgbm_prob,rf_prob,models_agree,signal
-INDHOTEL.NS,66.4,69.4,76.2,53.6,3,🟡 MILD BUY — 2-3 models agree
-KPIL.NS,64.5,70.2,70.3,52.9,3,🟡 MILD BUY — 2-3 models agree
-TATACONSUM.NS,64.3,69.1,70.4,53.6,3,🟡 MILD BUY — 2-3 models agree
+INDHOTEL.NS,65.7,68.4,75.0,53.6,3,🟡 MILD BUY — 2-3 models agree
+KPIL.NS,64.7,71.0,70.3,52.8,3,🟡 MILD BUY — 2-3 models agree
+TATACONSUM.NS,64.6,69.4,70.9,53.4,3,🟡 MILD BUY — 2-3 models agree
+DLF.NS,64.0,67.7,70.7,53.6,3,🟡 MILD BUY — 2-3 models agree
 NIFTYBEES.NS,63.9,68.1,69.8,53.9,3,🟡 MILD BUY — 2-3 models agree
-TMPV.NS,63.9,68.3,70.5,53.0,3,🟡 MILD BUY — 2-3 models agree
-DLF.NS,63.9,67.3,70.7,53.6,3,🟡 MILD BUY — 2-3 models agree
 IRCON.NS,63.5,67.6,69.4,53.6,3,🟡 MILD BUY — 2-3 models agree
+TMPV.NS,63.2,67.3,69.3,53.0,3,🟡 MILD BUY — 2-3 models agree
+CPSEETF.NS,63.1,70.7,64.9,53.8,3,🟡 MILD BUY — 2-3 models agree
 UBL.NS,63.0,65.2,70.0,53.8,3,🟡 MILD BUY — 2-3 models agree
-ABCAPITAL.NS,62.5,68.7,65.7,53.2,3,🟡 MILD BUY — 2-3 models agree
+INDIGO.NS,62.9,66.2,69.4,53.2,3,🟡 MILD BUY — 2-3 models agree
+LEMONTREE.NS,62.6,66.6,68.2,53.0,3,🟡 MILD BUY — 2-3 models agree
 IPCALAB.NS,62.5,65.0,69.6,52.9,3,🟡 MILD BUY — 2-3 models agree
-ICICIBANK.NS,62.5,66.9,67.2,53.5,3,🟡 MILD BUY — 2-3 models agree
-LEMONTREE.NS,62.4,65.1,68.5,53.6,3,🟡 MILD BUY — 2-3 models agree
-AXISBANK.NS,62.2,63.3,69.3,53.9,3,🟡 MILD BUY — 2-3 models agree
-KIMS.NS,62.2,65.8,67.8,53.0,3,🟡 MILD BUY — 2-3 models agree
 ITC.NS,62.2,67.0,66.4,53.2,3,🟡 MILD BUY — 2-3 models agree
-MARICO.NS,62.1,63.6,69.7,53.1,3,🟡 MILD BUY — 2-3 models agree
 LODHA.NS,62.1,66.1,66.6,53.6,3,🟡 MILD BUY — 2-3 models agree
-HINDALCO.NS,62.1,65.7,67.5,53.1,3,🟡 MILD BUY — 2-3 models agree
-TRENT.NS,61.9,65.2,67.3,53.2,3,🟡 MILD BUY — 2-3 models agree
-PHOENIXLTD.NS,61.9,65.5,65.9,54.2,3,🟡 MILD BUY — 2-3 models agree
+HINDALCO.NS,62.0,65.4,67.4,53.0,3,🟡 MILD BUY — 2-3 models agree
 BAJFINANCE.NS,61.9,63.5,69.3,52.9,3,🟡 MILD BUY — 2-3 models agree
-EASEMYTRIP.NS,61.8,63.6,69.4,52.4,3,🟡 MILD BUY — 2-3 models agree
-INDIGO.NS,61.8,64.8,67.5,53.2,3,🟡 MILD BUY — 2-3 models agree
-SYNGENE.NS,61.7,66.6,66.7,51.9,3,🟡 MILD BUY — 2-3 models agree
+PHOENIXLTD.NS,61.9,65.5,65.9,54.2,3,🟡 MILD BUY — 2-3 models agree
+M&M.NS,61.9,62.1,69.3,54.2,3,🟡 MILD BUY — 2-3 models agree
 MINDAIND.NS,61.7,65.6,66.9,52.7,3,🟡 MILD BUY — 2-3 models agree
-M&M.NS,61.6,61.2,69.3,54.2,3,🟡 MILD BUY — 2-3 models agree
 ROUTE.NS,61.6,64.1,68.1,52.7,3,🟡 MILD BUY — 2-3 models agree
-VEDL.NS,61.5,69.1,63.3,52.0,3,🟡 MILD BUY — 2-3 models agree
-BAJAJFINSV.NS,61.5,65.5,66.0,52.9,3,🟡 MILD BUY — 2-3 models agree
 LICI.NS,61.5,64.5,67.0,53.0,3,🟡 MILD BUY — 2-3 models agree
+SYNGENE.NS,61.5,65.8,66.7,51.9,3,🟡 MILD BUY — 2-3 models agree
+BAJAJFINSV.NS,61.5,65.5,66.0,52.9,3,🟡 MILD BUY — 2-3 models agree
+OBEROIRLTY.NS,61.5,62.1,69.5,52.8,3,🟡 MILD BUY — 2-3 models agree
 NESTLEIND.NS,61.4,61.3,69.9,53.2,3,🟡 MILD BUY — 2-3 models agree
-OBEROIRLTY.NS,61.4,61.8,69.5,52.8,3,🟡 MILD BUY — 2-3 models agree
-MON100.NS,61.4,67.5,63.3,53.5,3,🟡 MILD BUY — 2-3 models agree
 BIKAJI.NS,61.4,63.4,66.8,54.2,3,🟡 MILD BUY — 2-3 models agree
+ABCAPITAL.NS,61.4,67.6,63.3,53.2,3,🟡 MILD BUY — 2-3 models agree
+KIMS.NS,61.4,64.7,66.5,53.0,3,🟡 MILD BUY — 2-3 models agree
+EASEMYTRIP.NS,61.3,62.0,69.5,52.3,3,🟡 MILD BUY — 2-3 models agree
+VEDL.NS,61.3,68.6,63.3,52.0,3,🟡 MILD BUY — 2-3 models agree
 BHARTIARTL.NS,61.3,60.9,68.9,53.9,3,🟡 MILD BUY — 2-3 models agree
-ALKEM.NS,61.3,63.9,67.1,52.7,3,🟡 MILD BUY — 2-3 models agree
+MARICO.NS,61.3,62.5,68.4,53.1,3,🟡 MILD BUY — 2-3 models agree
+IDEA.NS,61.2,66.3,64.2,53.0,3,🟡 MILD BUY — 2-3 models agree
 PIDILITIND.NS,61.2,65.6,64.6,53.6,3,🟡 MILD BUY — 2-3 models agree
 PDRP.NS,61.2,64.0,66.4,53.0,3,🟡 MILD BUY — 2-3 models agree
-IDEA.NS,61.2,66.3,64.2,53.0,3,🟡 MILD BUY — 2-3 models agree
-NYKAA.NS,61.2,62.0,69.2,52.4,3,🟡 MILD BUY — 2-3 models agree
-HDFCBANK.NS,61.1,62.9,67.5,52.9,3,🟡 MILD BUY — 2-3 models agree
 AMBER.NS,61.1,71.6,59.9,51.7,3,🟡 MILD BUY — 2-3 models agree
 BRIGADE.NS,61.1,61.6,68.1,53.5,3,🟡 MILD BUY — 2-3 models agree
-HDFCLIFE.NS,61.1,63.1,67.0,53.3,3,🟡 MILD BUY — 2-3 models agree
 MOTHERSON.NS,61.0,60.9,68.7,53.4,3,🟡 MILD BUY — 2-3 models agree
 TORNTPHARM.NS,61.0,63.4,67.1,52.5,3,🟡 MILD BUY — 2-3 models agree
+ALKEM.NS,61.0,64.6,65.7,52.7,3,🟡 MILD BUY — 2-3 models agree
 SHRIRAMFIN.NS,61.0,66.2,63.8,53.1,3,🟡 MILD BUY — 2-3 models agree
+HDFCLIFE.NS,60.9,62.2,67.4,53.1,3,🟡 MILD BUY — 2-3 models agree
+MON100.NS,60.9,66.0,63.3,53.5,3,🟡 MILD BUY — 2-3 models agree
 DMART.NS,60.9,61.5,68.7,52.7,3,🟡 MILD BUY — 2-3 models agree
 IOC.NS,60.9,67.0,63.7,52.1,3,🟡 MILD BUY — 2-3 models agree
-NMDC.NS,60.9,61.6,67.6,53.6,3,🟡 MILD BUY — 2-3 models agree
-TITAN.NS,60.8,63.4,65.8,53.1,3,🟡 MILD BUY — 2-3 models agree
-ONGC.NS,60.7,69.3,61.3,51.7,3,🟡 MILD BUY — 2-3 models agree
-TANLA.NS,60.6,63.5,64.9,53.3,3,🟡 MILD BUY — 2-3 models agree
+SBIN.NS,60.8,65.9,64.6,52.1,3,🟡 MILD BUY — 2-3 models agree
+GRSE.NS,60.7,60.5,68.3,53.3,3,🟡 MILD BUY — 2-3 models agree
+TITAN.NS,60.7,63.4,65.9,52.6,3,🟡 MILD BUY — 2-3 models agree
 HINDCOPPER.NS,60.6,64.1,65.3,52.6,3,🟡 MILD BUY — 2-3 models agree
-JINDALSTEL.NS,60.5,66.8,60.9,53.9,3,🟡 MILD BUY — 2-3 models agree
-SKFINDIA.NS,60.5,65.9,62.8,52.8,3,🟡 MILD BUY — 2-3 models agree
-RADICO.NS,60.5,63.9,64.3,53.4,3,🟡 MILD BUY — 2-3 models agree
+BDL.NS,60.6,61.2,67.1,53.4,3,🟡 MILD BUY — 2-3 models agree
+TRENT.NS,60.6,63.6,65.3,52.9,3,🟡 MILD BUY — 2-3 models agree
+TANLA.NS,60.6,63.5,64.9,53.3,3,🟡 MILD BUY — 2-3 models agree
 DRREDDY.NS,60.5,62.2,65.6,53.7,3,🟡 MILD BUY — 2-3 models agree
-PAGEIND.NS,60.5,63.5,64.6,53.3,3,🟡 MILD BUY — 2-3 models agree
-GRSE.NS,60.5,60.1,68.3,53.0,3,🟡 MILD BUY — 2-3 models agree
+ONGC.NS,60.5,68.7,61.3,51.7,3,🟡 MILD BUY — 2-3 models agree
+JINDALSTEL.NS,60.5,66.8,60.9,53.9,3,🟡 MILD BUY — 2-3 models agree
+RADICO.NS,60.5,63.9,64.3,53.4,3,🟡 MILD BUY — 2-3 models agree
+SKFINDIA.NS,60.5,65.9,62.8,52.8,3,🟡 MILD BUY — 2-3 models agree
+SRF.NS,60.4,63.2,64.5,53.5,3,🟡 MILD BUY — 2-3 models agree
+HDFCBANK.NS,60.4,63.4,64.9,52.9,3,🟡 MILD BUY — 2-3 models agree
+NYKAA.NS,60.4,60.8,67.9,52.4,3,🟡 MILD BUY — 2-3 models agree
 VBL.NS,60.4,63.6,64.8,52.7,3,🟡 MILD BUY — 2-3 models agree
-SRF.NS,60.4,62.8,64.9,53.4,3,🟡 MILD BUY — 2-3 models agree
-IGL.NS,60.4,62.2,66.5,52.7,3,🟡 MILD BUY — 2-3 models agree
-HINDZINC.NS,60.4,63.6,64.4,53.3,3,🟡 MILD BUY — 2-3 models agree
 WESTLIFE.NS,60.3,61.2,65.9,54.0,3,🟡 MILD BUY — 2-3 models agree
-BANSALWIRE.NS,60.2,63.7,64.8,52.2,3,🟡 MILD BUY — 2-3 models agree
+IGL.NS,60.3,61.8,66.5,52.7,3,🟡 MILD BUY — 2-3 models agree
 BERGEPAINT.NS,60.2,63.2,64.3,53.1,3,🟡 MILD BUY — 2-3 models agree
+NMDC.NS,60.1,60.4,66.2,53.6,3,🟡 MILD BUY — 2-3 models agree
 MGL.NS,60.1,65.3,62.7,52.3,3,🟡 MILD BUY — 2-3 models agree
-KOTAKBANK.NS,60.1,64.5,63.1,52.6,3,🟡 MILD BUY — 2-3 models agree
-JUBLFOOD.NS,60.1,61.0,66.3,53.0,3,🟡 MILD BUY — 2-3 models agree
 MAXHEALTH.NS,60.1,59.4,68.7,52.2,3,🟡 MILD BUY — 2-3 models agree
-BALAMINES.NS,60.0,63.5,63.3,53.0,3,🟡 MILD BUY — 2-3 models agree
 APOLLOTYRE.NS,60.0,60.8,66.0,53.2,3,🟡 MILD BUY — 2-3 models agree
 MARUTI.NS,60.0,62.9,64.1,52.9,3,🟡 MILD BUY — 2-3 models agree
-BDL.NS,59.9,58.9,67.8,53.0,3,🟡 MILD BUY — 2-3 models agree
 SIEMENS.NS,59.9,60.0,67.0,52.9,3,🟡 MILD BUY — 2-3 models agree
-SAPPHIRE.NS,59.8,63.2,64.2,52.0,3,🟡 MILD BUY — 2-3 models agree
+BANSALWIRE.NS,59.8,62.4,64.8,52.2,3,🟡 MILD BUY — 2-3 models agree
+NAUKRI.NS,59.8,58.7,67.2,53.5,3,🟡 MILD BUY — 2-3 models agree
 NBCC.NS,59.8,62.6,63.5,53.2,3,🟡 MILD BUY — 2-3 models agree
-NAUKRI.NS,59.7,58.7,67.2,53.3,3,🟡 MILD BUY — 2-3 models agree
+POWERGRID.NS,59.7,60.7,64.5,53.9,3,🟡 MILD BUY — 2-3 models agree
+SAPPHIRE.NS,59.7,62.9,64.2,52.0,3,🟡 MILD BUY — 2-3 models agree
 COLPAL.NS,59.7,63.6,62.9,52.7,3,🟡 MILD BUY — 2-3 models agree
-MANKIND.NS,59.7,61.6,64.7,52.8,3,🟡 MILD BUY — 2-3 models agree
 AMBUJACEM.NS,59.7,59.3,66.1,53.8,3,🟡 MILD BUY — 2-3 models agree
-HEROMOTOCO.NS,59.7,64.0,62.5,52.6,3,🟡 MILD BUY — 2-3 models agree
-HUDCO.NS,59.7,61.4,64.5,53.2,3,🟡 MILD BUY — 2-3 models agree
-PAYTM.NS,59.6,63.8,62.1,53.0,3,🟡 MILD BUY — 2-3 models agree
-HINDUNILVR.NS,59.6,60.5,64.9,53.5,3,🟡 MILD BUY — 2-3 models agree
-TIMKEN.NS,59.6,60.1,65.4,53.1,3,🟡 MILD BUY — 2-3 models agree
-LT.NS,59.6,59.6,67.5,51.7,3,🟡 MILD BUY — 2-3 models agree
+KOTAKBANK.NS,59.6,63.2,62.9,52.8,3,🟡 MILD BUY — 2-3 models agree
+AARTIIND.NS,59.6,62.9,62.6,53.4,3,🟡 MILD BUY — 2-3 models agree
+AXISBANK.NS,59.6,58.1,66.5,54.1,3,🟡 MILD BUY — 2-3 models agree
 UTIAMC.NS,59.6,62.4,63.8,52.5,3,🟡 MILD BUY — 2-3 models agree
+ICICIBANK.NS,59.6,59.0,66.1,53.6,3,🟡 MILD BUY — 2-3 models agree
+PAYTM.NS,59.6,63.8,62.1,53.0,3,🟡 MILD BUY — 2-3 models agree
+TIMKEN.NS,59.6,60.1,65.4,53.1,3,🟡 MILD BUY — 2-3 models agree
+LT.NS,59.6,59.5,67.5,51.9,3,🟡 MILD BUY — 2-3 models agree
+HINDZINC.NS,59.6,62.5,63.0,53.3,3,🟡 MILD BUY — 2-3 models agree
 VOLTAS.NS,59.6,61.8,63.8,53.2,3,🟡 MILD BUY — 2-3 models agree
+OIL.NS,59.6,64.3,61.7,52.8,3,🟡 MILD BUY — 2-3 models agree
 BHARATFORG.NS,59.5,58.3,67.0,53.1,3,🟡 MILD BUY — 2-3 models agree
-MUTHOOTFIN.NS,59.5,64.6,61.7,52.1,3,🟡 MILD BUY — 2-3 models agree
+ULTRACEMCO.NS,59.5,64.0,62.2,52.2,3,🟡 MILD BUY — 2-3 models agree
+HEROMOTOCO.NS,59.5,63.4,62.5,52.6,3,🟡 MILD BUY — 2-3 models agree
 COALINDIA.NS,59.5,63.6,62.2,52.7,3,🟡 MILD BUY — 2-3 models agree
 CAMS.NS,59.5,62.5,63.6,52.3,3,🟡 MILD BUY — 2-3 models agree
-BAJAJHLDNG.NS,59.4,60.5,64.6,53.1,3,🟡 MILD BUY — 2-3 models agree
-HDFCAMC.NS,59.4,61.3,63.9,52.9,3,🟡 MILD BUY — 2-3 models agree
-POWERGRID.NS,59.4,60.3,64.1,53.9,3,🟡 MILD BUY — 2-3 models agree
+BAJAJHLDNG.NS,59.4,59.5,65.7,53.1,3,🟡 MILD BUY — 2-3 models agree
 PERSISTENT.NS,59.4,59.7,65.2,53.3,3,🟡 MILD BUY — 2-3 models agree
-PRESTIGE.NS,59.4,60.7,64.3,53.1,3,🟡 MILD BUY — 2-3 models agree
-MRPL.NS,59.4,60.7,64.7,52.8,3,🟡 MILD BUY — 2-3 models agree
-SHYAMMETL.NS,59.4,59.1,65.6,53.5,3,🟡 MILD BUY — 2-3 models agree
-ULTRACEMCO.NS,59.4,61.3,64.8,52.2,3,🟡 MILD BUY — 2-3 models agree
-TORNTPOWER.NS,59.3,60.8,64.2,52.9,3,🟡 MILD BUY — 2-3 models agree
+MUTHOOTFIN.NS,59.4,65.1,60.9,52.3,3,🟡 MILD BUY — 2-3 models agree
+SCHAEFFLER.NS,59.3,60.3,65.1,52.5,3,🟡 MILD BUY — 2-3 models agree
 NH.NS,59.3,60.6,65.1,52.1,3,🟡 MILD BUY — 2-3 models agree
-NTPC.NS,59.3,61.0,64.0,53.0,3,🟡 MILD BUY — 2-3 models agree
-SCHAEFFLER.NS,59.2,60.0,65.1,52.5,3,🟡 MILD BUY — 2-3 models agree
-GODREJCP.NS,59.2,56.5,67.5,53.6,3,🟡 MILD BUY — 2-3 models agree
-ADANIPOWER.NS,59.2,60.6,63.3,53.6,3,🟡 MILD BUY — 2-3 models agree
+TORNTPOWER.NS,59.3,60.8,64.2,52.9,3,🟡 MILD BUY — 2-3 models agree
 IRCTC.NS,59.2,63.1,61.4,53.1,3,🟡 MILD BUY — 2-3 models agree
-IRFC.NS,59.2,61.2,62.5,53.8,3,🟡 MILD BUY — 2-3 models agree
-OIL.NS,59.2,63.5,61.1,52.9,3,🟡 MILD BUY — 2-3 models agree
-PNB.NS,59.1,60.8,64.3,52.3,3,🟡 MILD BUY — 2-3 models agree
-LTIM.NS,59.1,60.7,64.6,51.9,3,🟡 MILD BUY — 2-3 models agree
-ASIANPAINT.NS,59.1,61.5,61.8,54.0,3,🟡 MILD BUY — 2-3 models agree
+PNB.NS,59.2,61.0,64.3,52.3,3,🟡 MILD BUY — 2-3 models agree
+GODREJCP.NS,59.2,56.5,67.5,53.6,3,🟡 MILD BUY — 2-3 models agree
+NTPC.NS,59.2,60.6,64.0,53.0,3,🟡 MILD BUY — 2-3 models agree
+ADANIPOWER.NS,59.2,60.6,63.3,53.6,3,🟡 MILD BUY — 2-3 models agree
 CESC.NS,59.1,56.4,69.2,51.9,3,🟡 MILD BUY — 2-3 models agree
-IOB.NS,59.0,63.0,60.7,53.2,3,🟡 MILD BUY — 2-3 models agree
+PRESTIGE.NS,59.1,60.2,64.1,53.1,3,🟡 MILD BUY — 2-3 models agree
+INDIAMART.NS,59.1,62.8,61.0,53.4,3,🟡 MILD BUY — 2-3 models agree
+ASIANPAINT.NS,59.1,61.5,61.8,54.0,3,🟡 MILD BUY — 2-3 models agree
 BHEL.NS,59.0,58.8,66.1,52.3,3,🟡 MILD BUY — 2-3 models agree
+SHYAMMETL.NS,59.0,58.0,65.5,53.5,3,🟡 MILD BUY — 2-3 models agree
 LAURUSLABS.NS,59.0,58.4,65.7,53.0,3,🟡 MILD BUY — 2-3 models agree
 AFFLE.NS,59.0,60.2,64.4,52.5,3,🟡 MILD BUY — 2-3 models agree
 SHREECEM.NS,59.0,60.3,63.5,53.1,3,🟡 MILD BUY — 2-3 models agree
-SPICEJET.NS,58.9,62.7,62.6,51.4,3,🟡 MILD BUY — 2-3 models agree
 YESBANK.NS,58.9,60.0,63.9,52.9,3,🟡 MILD BUY — 2-3 models agree
-SUNTV.NS,58.8,59.5,63.2,53.6,3,🟡 MILD BUY — 2-3 models agree
+IOB.NS,58.9,63.3,60.2,53.2,3,🟡 MILD BUY — 2-3 models agree
+JUBLFOOD.NS,58.9,59.9,63.9,53.0,3,🟡 MILD BUY — 2-3 models agree
+SPICEJET.NS,58.9,62.7,62.6,51.4,3,🟡 MILD BUY — 2-3 models agree
+IRFC.NS,58.8,60.1,62.5,53.8,3,🟡 MILD BUY — 2-3 models agree
 JSWSTEEL.NS,58.8,60.9,62.5,53.2,3,🟡 MILD BUY — 2-3 models agree
-BSE.NS,58.7,59.7,62.8,53.5,3,🟡 MILD BUY — 2-3 models agree
+GODREJPROP.NS,58.8,61.8,61.6,52.8,3,🟡 MILD BUY — 2-3 models agree
+MANKIND.NS,58.8,60.5,63.3,52.8,3,🟡 MILD BUY — 2-3 models agree
+SUNTV.NS,58.8,59.5,63.2,53.6,3,🟡 MILD BUY — 2-3 models agree
 TATACOMM.NS,58.7,58.5,64.6,53.1,3,🟡 MILD BUY — 2-3 models agree
-DEEPAKNTR.NS,58.7,61.2,62.2,52.7,3,🟡 MILD BUY — 2-3 models agree
-GODREJPROP.NS,58.7,61.2,62.0,52.8,3,🟡 MILD BUY — 2-3 models agree
-AJANTPHARM.NS,58.7,59.2,63.5,53.4,3,🟡 MILD BUY — 2-3 models agree
-SAIL.NS,58.7,61.1,62.3,52.6,3,🟡 MILD BUY — 2-3 models agree
 ADANIPORTS.NS,58.7,62.8,60.2,53.1,3,🟡 MILD BUY — 2-3 models agree
-AARTIIND.NS,58.7,62.1,60.8,53.1,3,🟡 MILD BUY — 2-3 models agree
-INDIAMART.NS,58.6,62.3,60.4,53.2,3,🟡 MILD BUY — 2-3 models agree
+TATAPOWER.NS,58.7,61.4,61.7,52.9,3,🟡 MILD BUY — 2-3 models agree
+DEEPAKNTR.NS,58.7,61.2,62.2,52.7,3,🟡 MILD BUY — 2-3 models agree
+SAIL.NS,58.7,61.1,62.3,52.6,3,🟡 MILD BUY — 2-3 models agree
+LTIM.NS,58.7,60.7,63.7,51.8,3,🟡 MILD BUY — 2-3 models agree
+BSE.NS,58.7,60.0,62.6,53.5,3,🟡 MILD BUY — 2-3 models agree
 TATAELXSI.NS,58.6,59.3,63.3,53.2,3,🟡 MILD BUY — 2-3 models agree
-EICHERMOT.NS,58.6,59.0,63.8,53.0,3,🟡 MILD BUY — 2-3 models agree
 CHOLAFIN.NS,58.6,63.5,59.7,52.6,3,🟡 MILD BUY — 2-3 models agree
+ADANIENT.NS,58.6,57.9,65.4,52.4,3,🟡 MILD BUY — 2-3 models agree
+EICHERMOT.NS,58.6,59.0,63.8,53.0,3,🟡 MILD BUY — 2-3 models agree
+HUDCO.NS,58.5,59.0,63.2,53.3,3,🟡 MILD BUY — 2-3 models agree
 SONACOMS.NS,58.5,56.4,66.8,52.4,3,🟡 MILD BUY — 2-3 models agree
-EMAMILTD.NS,58.4,61.1,61.2,52.9,3,🟡 MILD BUY — 2-3 models agree
+MRPL.NS,58.5,59.6,63.3,52.8,3,🟡 MILD BUY — 2-3 models agree
 RVNL.NS,58.4,63.8,59.3,52.2,3,🟡 MILD BUY — 2-3 models agree
-INFY.NS,58.3,57.0,65.9,51.9,3,🟡 MILD BUY — 2-3 models agree
-TMCV.NS,58.2,59.9,62.0,52.8,3,🟡 MILD BUY — 2-3 models agree
+HDFCAMC.NS,58.4,60.9,61.3,52.9,3,🟡 MILD BUY — 2-3 models agree
+HINDUNILVR.NS,58.4,59.4,62.4,53.5,3,🟡 MILD BUY — 2-3 models agree
+EMAMILTD.NS,58.4,61.1,61.2,52.9,3,🟡 MILD BUY — 2-3 models agree
+BALAMINES.NS,58.4,59.6,62.3,53.3,3,🟡 MILD BUY — 2-3 models agree
+INFY.NS,58.3,57.0,65.9,51.8,3,🟡 MILD BUY — 2-3 models agree
 MMTC.NS,58.2,61.6,59.7,53.2,3,🟡 MILD BUY — 2-3 models agree
-ACC.NS,58.2,55.3,66.1,53.2,3,🟡 MILD BUY — 2-3 models agree
-ADANIENT.NS,58.2,57.5,64.5,52.4,3,🟡 MILD BUY — 2-3 models agree
-DELTACORP.NS,58.2,58.7,62.5,53.6,3,🟡 MILD BUY — 2-3 models agree
-CPSEETF.NS,58.1,62.0,58.8,53.4,3,🟡 MILD BUY — 2-3 models agree
-KPITTECH.NS,58.1,54.6,67.2,52.6,3,🟡 MILD BUY — 2-3 models agree
-SOLARINDS.NS,58.0,58.7,62.7,52.6,3,🟡 MILD BUY — 2-3 models agree
+TMCV.NS,58.2,59.9,62.0,52.8,3,🟡 MILD BUY — 2-3 models agree
+ACC.NS,58.1,55.1,66.1,53.3,3,🟡 MILD BUY — 2-3 models agree
 UPL.NS,58.0,57.1,63.0,53.7,3,🟡 MILD BUY — 2-3 models agree
-KAYNES.NS,58.0,61.1,60.4,52.4,3,🟡 MILD BUY — 2-3 models agree
-NATCOPHARM.NS,57.9,56.9,64.1,52.6,3,⚪ NEUTRAL — Models uncertain
-SBIN.NS,57.9,60.4,60.9,52.4,3,⚪ NEUTRAL — Models uncertain
+DELTACORP.NS,58.0,57.9,62.5,53.6,3,🟡 MILD BUY — 2-3 models agree
+SOLARINDS.NS,58.0,58.7,62.7,52.6,3,🟡 MILD BUY — 2-3 models agree
 ABBOTINDIA.NS,57.9,60.0,60.7,53.1,3,⚪ NEUTRAL — Models uncertain
-AUROPHARMA.NS,57.9,60.3,62.0,51.4,3,⚪ NEUTRAL — Models uncertain
-BEL.NS,57.9,56.1,63.8,53.8,3,⚪ NEUTRAL — Models uncertain
-DABUR.NS,57.8,62.5,58.9,52.0,3,⚪ NEUTRAL — Models uncertain
+NATCOPHARM.NS,57.9,56.9,64.1,52.6,3,⚪ NEUTRAL — Models uncertain
 TIINDIA.NS,57.8,60.6,59.5,53.5,3,⚪ NEUTRAL — Models uncertain
 JIOFIN.NS,57.8,60.3,59.8,53.2,3,⚪ NEUTRAL — Models uncertain
+AJANTPHARM.NS,57.8,58.1,62.1,53.4,3,⚪ NEUTRAL — Models uncertain
+KAYNES.NS,57.8,58.1,63.2,52.1,3,⚪ NEUTRAL — Models uncertain
+PNCINFRA.NS,57.8,54.9,66.0,52.7,3,⚪ NEUTRAL — Models uncertain
+BEL.NS,57.8,55.7,63.8,53.8,3,⚪ NEUTRAL — Models uncertain
 MANAPPURAM.NS,57.8,57.8,62.4,53.2,3,⚪ NEUTRAL — Models uncertain
-HCLTECH.NS,57.7,53.4,67.8,51.8,3,⚪ NEUTRAL — Models uncertain
-SUZLON.NS,57.7,56.1,63.1,53.8,3,⚪ NEUTRAL — Models uncertain
 GRANULES.NS,57.7,56.6,63.6,52.8,3,⚪ NEUTRAL — Models uncertain
-TATAPOWER.NS,57.6,59.9,59.1,53.7,3,⚪ NEUTRAL — Models uncertain
+SUZLON.NS,57.7,56.1,63.1,53.8,3,⚪ NEUTRAL — Models uncertain
+AUROPHARMA.NS,57.7,58.6,62.5,52.1,3,⚪ NEUTRAL — Models uncertain
 ATGL.NS,57.5,59.8,59.1,53.5,3,⚪ NEUTRAL — Models uncertain
+TCS.NS,57.5,55.4,64.6,52.3,3,⚪ NEUTRAL — Models uncertain
 BALKRISIND.NS,57.5,56.2,63.1,53.0,3,⚪ NEUTRAL — Models uncertain
-TCS.NS,57.4,55.4,64.6,52.0,3,⚪ NEUTRAL — Models uncertain
+DABUR.NS,57.3,61.1,57.8,53.1,3,⚪ NEUTRAL — Models uncertain
+KPITTECH.NS,57.3,53.5,65.8,52.6,3,⚪ NEUTRAL — Models uncertain
 MASTEK.NS,57.3,54.0,65.3,52.5,3,⚪ NEUTRAL — Models uncertain
-ALKYLAMINE.NS,57.1,59.3,59.4,52.5,3,⚪ NEUTRAL — Models uncertain
-HAVELLS.NS,57.1,54.2,63.7,53.4,3,⚪ NEUTRAL — Models uncertain
-SJVN.NS,57.1,60.3,57.6,53.5,3,⚪ NEUTRAL — Models uncertain
+SJVN.NS,57.2,61.0,57.1,53.5,3,⚪ NEUTRAL — Models uncertain
 NHPC.NS,57.1,58.7,59.0,53.5,3,⚪ NEUTRAL — Models uncertain
-GAIL.NS,57.0,58.5,60.2,52.2,3,⚪ NEUTRAL — Models uncertain
-EIHOTEL.NS,56.9,54.5,63.0,53.3,3,⚪ NEUTRAL — Models uncertain
+EIHOTEL.NS,57.1,54.7,63.4,53.4,3,⚪ NEUTRAL — Models uncertain
+HAVELLS.NS,57.1,54.2,63.7,53.4,3,⚪ NEUTRAL — Models uncertain
+NAM-INDIA.NS,57.0,56.4,61.3,53.4,3,⚪ NEUTRAL — Models uncertain
+GAIL.NS,57.0,58.6,60.2,52.2,3,⚪ NEUTRAL — Models uncertain
 LTM.NS,56.9,57.3,59.7,53.6,3,⚪ NEUTRAL — Models uncertain
+ZENSARTECH.NS,56.9,56.5,61.0,53.1,3,⚪ NEUTRAL — Models uncertain
+ALKYLAMINE.NS,56.9,58.8,59.4,52.5,3,⚪ NEUTRAL — Models uncertain
+JPPOWER.NS,56.9,58.0,61.1,51.6,3,⚪ NEUTRAL — Models uncertain
 KEC.NS,56.8,57.4,59.8,53.0,3,⚪ NEUTRAL — Models uncertain
 ETERNAL.NS,56.8,55.9,62.9,51.7,3,⚪ NEUTRAL — Models uncertain
 COCHINSHIP.NS,56.8,57.9,58.9,53.6,3,⚪ NEUTRAL — Models uncertain
 ANGELONE.NS,56.7,52.5,64.9,52.9,3,⚪ NEUTRAL — Models uncertain
+PAGEIND.NS,56.7,54.8,61.8,53.4,3,⚪ NEUTRAL — Models uncertain
 MTARTECH.NS,56.6,53.7,62.9,53.0,3,⚪ NEUTRAL — Models uncertain
-RELIANCE.NS,56.5,56.8,60.4,52.4,3,⚪ NEUTRAL — Models uncertain
 IIFL.NS,56.5,55.4,61.8,52.3,3,⚪ NEUTRAL — Models uncertain
+HCLTECH.NS,56.4,53.4,63.7,52.1,3,⚪ NEUTRAL — Models uncertain
+RELIANCE.NS,56.4,56.4,60.4,52.3,3,⚪ NEUTRAL — Models uncertain
 HINDPETRO.NS,56.3,55.9,60.0,53.1,3,⚪ NEUTRAL — Models uncertain
-ABB.NS,56.2,56.3,59.8,52.4,3,⚪ NEUTRAL — Models uncertain
-BAJAJ-AUTO.NS,56.1,56.3,59.4,52.5,3,⚪ NEUTRAL — Models uncertain
+ABB.NS,56.1,56.3,59.8,52.4,3,⚪ NEUTRAL — Models uncertain
 NATIONALUM.NS,56.0,54.7,60.2,53.1,3,⚪ NEUTRAL — Models uncertain
+BAJAJ-AUTO.NS,56.0,56.2,59.4,52.4,3,⚪ NEUTRAL — Models uncertain
 INDUSINDBK.NS,55.8,54.9,60.7,51.7,3,⚪ NEUTRAL — Models uncertain
 MPHASIS.NS,55.8,57.4,57.7,52.3,3,⚪ NEUTRAL — Models uncertain
 MAZDOCK.NS,55.7,52.2,61.8,53.0,3,⚪ NEUTRAL — Models uncertain
-JPPOWER.NS,55.7,54.2,60.4,52.3,3,⚪ NEUTRAL — Models uncertain
 BANKBARODA.NS,55.6,53.5,61.4,52.0,3,⚪ NEUTRAL — Models uncertain
-HOMEFIRST.NS,55.4,53.5,60.6,52.2,3,⚪ NEUTRAL — Models uncertain
-GOLDBEES.NS,55.4,57.8,56.4,51.9,3,⚪ NEUTRAL — Models uncertain
 APLAPOLLO.NS,55.4,55.7,58.1,52.2,3,⚪ NEUTRAL — Models uncertain
+ADANIENSOL.NS,55.3,53.9,59.0,53.0,3,⚪ NEUTRAL — Models uncertain
 LUPIN.NS,55.2,49.4,64.5,51.7,2,⚪ NEUTRAL — Models uncertain
 ADANIGREEN.NS,55.0,52.0,60.6,52.5,3,⚪ NEUTRAL — Models uncertain
-APOLLOHOSP.NS,54.9,53.4,59.6,51.7,3,⚪ NEUTRAL — Models uncertain
-BIOCON.NS,54.9,55.4,60.0,49.4,2,⚪ NEUTRAL — Models uncertain
+APOLLOHOSP.NS,54.9,53.7,59.5,51.6,3,⚪ NEUTRAL — Models uncertain
 CIPLA.NS,54.8,56.8,56.6,51.0,3,⚪ NEUTRAL — Models uncertain
-POLICYBZR.NS,54.8,50.9,60.7,52.7,3,⚪ NEUTRAL — Models uncertain
-DIXON.NS,54.7,51.6,60.7,52.0,3,⚪ NEUTRAL — Models uncertain
 TATASTEEL.NS,54.6,55.0,56.4,52.4,3,⚪ NEUTRAL — Models uncertain
-WIPRO.NS,54.5,51.8,58.8,52.8,3,⚪ NEUTRAL — Models uncertain
-ADANIENSOL.NS,54.4,51.4,58.8,53.1,3,⚪ NEUTRAL — Models uncertain
+BIOCON.NS,54.5,54.2,59.9,49.4,2,⚪ NEUTRAL — Models uncertain
+DIXON.NS,54.4,50.7,60.6,51.8,3,⚪ NEUTRAL — Models uncertain
 NAVINFLUOR.NS,54.4,50.1,61.5,51.4,3,⚪ NEUTRAL — Models uncertain
+BPCL.NS,54.3,57.7,52.4,52.8,3,⚪ NEUTRAL — Models uncertain
 COFORGE.NS,54.1,49.7,60.3,52.3,2,⚪ NEUTRAL — Models uncertain
+HOMEFIRST.NS,54.0,51.5,58.0,52.3,3,⚪ NEUTRAL — Models uncertain
+WIPRO.NS,54.0,50.0,58.8,53.1,2,⚪ NEUTRAL — Models uncertain
 CUMMINSIND.NS,53.9,54.1,55.7,52.0,3,⚪ NEUTRAL — Models uncertain
-NAM-INDIA.NS,53.9,49.1,59.3,53.2,2,⚪ NEUTRAL — Models uncertain
-BPCL.NS,53.7,55.8,52.4,52.8,3,⚪ NEUTRAL — Models uncertain
+POLICYBZR.NS,53.8,50.9,57.9,52.7,3,⚪ NEUTRAL — Models uncertain
+GOLDBEES.NS,53.6,55.0,54.0,51.9,3,⚪ NEUTRAL — Models uncertain
 ZYDUSLIFE.NS,53.2,48.3,60.9,50.3,2,⚪ NEUTRAL — Models uncertain
 BOSCHLTD.NS,53.1,46.8,60.7,51.7,2,⚪ NEUTRAL — Models uncertain
-HAL.NS,51.2,45.0,56.6,52.1,2,⚪ NEUTRAL — Models uncertain
+HAL.NS,51.5,45.4,57.1,52.1,2,⚪ NEUTRAL — Models uncertain
 FIVESTAR.NS,50.6,42.9,55.6,53.4,2,⚪ NEUTRAL — Models uncertain
 DATAPATTNS.NS,49.9,46.7,53.5,49.4,1,⚪ NEUTRAL — Models uncertain
-SUNPHARMA.NS,49.9,46.2,52.5,50.9,2,⚪ NEUTRAL — Models uncertain
-BLS.NS,48.8,48.8,49.2,48.3,0,⚪ NEUTRAL — Models uncertain
+SUNPHARMA.NS,47.0,41.6,48.3,50.9,1,⚪ NEUTRAL — Models uncertain
+BLS.NS,45.8,38.5,50.4,48.5,1,⚪ NEUTRAL — Models uncertain
