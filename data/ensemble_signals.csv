@@ -2,217 +2,217 @@ ticker,ensemble_probability,xgb_prob,lgbm_prob,rf_prob,models_agree,signal
 GRSE.NS,48.7,51.5,50.1,44.4,2,⚪ NEUTRAL — Models uncertain
 IEX.NS,48.0,50.2,48.1,45.6,1,⚪ NEUTRAL — Models uncertain
 MAZDOCK.NS,47.3,47.3,49.3,45.2,0,⚪ NEUTRAL — Models uncertain
-DLF.NS,47.2,47.1,49.5,45.1,0,⚪ NEUTRAL — Models uncertain
-HINDUNILVR.NS,47.0,45.8,50.8,44.4,1,⚪ NEUTRAL — Models uncertain
-TATAPOWER.NS,46.9,49.6,47.2,44.1,0,⚪ NEUTRAL — Models uncertain
-OIL.NS,46.7,45.6,50.0,44.4,0,⚪ NEUTRAL — Models uncertain
+OIL.NS,47.1,47.0,50.0,44.4,0,⚪ NEUTRAL — Models uncertain
+TATAPOWER.NS,46.9,49.6,47.0,44.1,0,⚪ NEUTRAL — Models uncertain
 CUMMINSIND.NS,46.5,49.0,46.7,44.0,0,⚪ NEUTRAL — Models uncertain
-DMART.NS,46.4,44.6,49.3,45.2,0,⚪ NEUTRAL — Models uncertain
-ITC.NS,46.4,46.4,47.6,45.2,0,⚪ NEUTRAL — Models uncertain
+KIMS.NS,46.5,45.5,49.3,44.6,0,⚪ NEUTRAL — Models uncertain
 NAUKRI.NS,46.3,46.9,46.3,45.7,0,⚪ NEUTRAL — Models uncertain
 EMAMILTD.NS,46.2,45.8,48.8,44.0,0,⚪ NEUTRAL — Models uncertain
+MARUTI.NS,46.2,45.1,47.7,45.8,0,⚪ NEUTRAL — Models uncertain
+HINDUNILVR.NS,46.2,43.3,50.8,44.5,1,⚪ NEUTRAL — Models uncertain
 NH.NS,46.1,47.8,45.8,44.7,0,⚪ NEUTRAL — Models uncertain
 BALKRISIND.NS,46.1,46.8,46.6,44.9,0,⚪ NEUTRAL — Models uncertain
 SOLARINDS.NS,46.0,44.9,48.5,44.5,0,⚪ NEUTRAL — Models uncertain
+DLF.NS,46.0,44.3,49.0,44.9,0,⚪ NEUTRAL — Models uncertain
+DMART.NS,45.9,43.0,49.2,45.6,0,⚪ NEUTRAL — Models uncertain
 BEL.NS,45.9,47.9,44.9,45.1,0,⚪ NEUTRAL — Models uncertain
+INDHOTEL.NS,45.9,44.7,48.6,44.2,0,⚪ NEUTRAL — Models uncertain
 SHRIRAMFIN.NS,45.9,47.1,45.9,44.7,0,⚪ NEUTRAL — Models uncertain
-INDHOTEL.NS,45.9,44.7,48.8,44.2,0,⚪ NEUTRAL — Models uncertain
-KIMS.NS,45.6,43.9,48.5,44.4,0,⚪ NEUTRAL — Models uncertain
-COALINDIA.NS,45.5,45.1,47.0,44.4,0,⚪ NEUTRAL — Models uncertain
+ITC.NS,45.6,47.6,44.1,45.1,0,⚪ NEUTRAL — Models uncertain
+COALINDIA.NS,45.5,43.8,48.2,44.4,0,⚪ NEUTRAL — Models uncertain
+LICI.NS,45.5,44.0,47.9,44.6,0,⚪ NEUTRAL — Models uncertain
 IRCTC.NS,45.4,43.8,47.4,45.0,0,⚪ NEUTRAL — Models uncertain
-NESTLEIND.NS,45.4,42.3,49.3,44.6,0,⚪ NEUTRAL — Models uncertain
+AMBER.NS,45.3,44.0,46.7,45.0,0,⚪ NEUTRAL — Models uncertain
 CAMS.NS,45.1,46.5,43.9,44.9,0,⚪ NEUTRAL — Models uncertain
-KOTAKBANK.NS,44.9,43.6,47.0,44.1,0,⚪ NEUTRAL — Models uncertain
-PERSISTENT.NS,44.9,44.2,46.3,44.1,0,⚪ NEUTRAL — Models uncertain
-LICI.NS,44.9,42.6,47.5,44.6,0,⚪ NEUTRAL — Models uncertain
-JINDALSTEL.NS,44.8,42.0,48.5,44.0,0,⚪ NEUTRAL — Models uncertain
-TMCV.NS,44.8,43.1,46.9,44.4,0,⚪ NEUTRAL — Models uncertain
+PERSISTENT.NS,44.9,41.9,49.1,43.8,0,⚪ NEUTRAL — Models uncertain
 PNB.NS,44.8,42.1,47.9,44.4,0,⚪ NEUTRAL — Models uncertain
-MARUTI.NS,44.7,43.2,45.9,44.9,0,⚪ NEUTRAL — Models uncertain
+JINDALSTEL.NS,44.8,42.0,48.5,44.0,0,⚪ NEUTRAL — Models uncertain
 NMDC.NS,44.7,42.5,47.0,44.4,0,⚪ NEUTRAL — Models uncertain
-ROUTE.NS,44.7,42.6,46.6,44.9,0,⚪ NEUTRAL — Models uncertain
-SKFINDIA.NS,44.5,44.4,44.3,44.6,0,⚪ NEUTRAL — Models uncertain
-DIXON.NS,44.5,42.6,45.0,45.8,0,⚪ NEUTRAL — Models uncertain
-CPSEETF.NS,44.4,43.6,44.8,44.8,0,⚪ NEUTRAL — Models uncertain
-ASIANPAINT.NS,44.4,42.9,46.0,44.3,0,⚪ NEUTRAL — Models uncertain
+KOTAKBANK.NS,44.7,42.1,47.8,44.1,0,⚪ NEUTRAL — Models uncertain
+TMCV.NS,44.7,42.9,46.7,44.6,0,⚪ NEUTRAL — Models uncertain
+NESTLEIND.NS,44.7,41.9,48.4,43.8,0,⚪ NEUTRAL — Models uncertain
+ROUTE.NS,44.6,42.6,46.4,44.9,0,⚪ NEUTRAL — Models uncertain
+CPSEETF.NS,44.4,43.7,44.8,44.8,0,⚪ NEUTRAL — Models uncertain
+ASIANPAINT.NS,44.4,42.9,45.8,44.3,0,⚪ NEUTRAL — Models uncertain
+IDEA.NS,44.4,45.0,43.4,44.8,0,⚪ NEUTRAL — Models uncertain
 NATIONALUM.NS,44.3,40.2,49.0,43.7,0,⚪ NEUTRAL — Models uncertain
-AMBER.NS,44.1,41.4,46.0,44.8,0,⚪ NEUTRAL — Models uncertain
-ABCAPITAL.NS,44.1,41.1,46.5,44.6,0,⚪ NEUTRAL — Models uncertain
-IDEA.NS,44.1,43.9,43.4,44.8,0,⚪ NEUTRAL — Models uncertain
 TATASTEEL.NS,44.1,39.9,48.3,44.1,0,⚪ NEUTRAL — Models uncertain
-ANGELONE.NS,44.0,39.4,48.6,43.9,0,⚪ NEUTRAL — Models uncertain
-PRESTIGE.NS,43.9,41.0,46.0,44.7,0,⚪ NEUTRAL — Models uncertain
-TMPV.NS,43.9,40.5,47.3,43.8,0,⚪ NEUTRAL — Models uncertain
-VBL.NS,43.6,39.9,46.2,44.5,0,⚪ NEUTRAL — Models uncertain
+ABCAPITAL.NS,44.0,41.1,46.3,44.6,0,⚪ NEUTRAL — Models uncertain
+DIXON.NS,44.0,42.0,44.3,45.8,0,⚪ NEUTRAL — Models uncertain
+PRESTIGE.NS,43.8,41.0,45.5,44.7,0,⚪ NEUTRAL — Models uncertain
+TMPV.NS,43.8,40.5,47.1,43.8,0,⚪ NEUTRAL — Models uncertain
+VBL.NS,43.5,39.9,46.0,44.5,0,⚪ NEUTRAL — Models uncertain
 BIKAJI.NS,43.5,40.3,45.2,45.0,0,⚪ NEUTRAL — Models uncertain
-HEROMOTOCO.NS,43.5,39.4,46.7,44.3,0,⚪ NEUTRAL — Models uncertain
 COCHINSHIP.NS,43.5,43.1,42.4,44.9,0,⚪ NEUTRAL — Models uncertain
-BAJAJHLDNG.NS,43.4,40.7,45.0,44.5,0,⚪ NEUTRAL — Models uncertain
 SRF.NS,43.4,37.6,48.6,44.0,0,⚪ NEUTRAL — Models uncertain
-VEDL.NS,43.3,41.9,42.9,45.1,0,⚪ NEUTRAL — Models uncertain
+BAJAJHLDNG.NS,43.4,40.7,45.0,44.5,0,⚪ NEUTRAL — Models uncertain
+HEROMOTOCO.NS,43.4,39.4,46.6,44.3,0,⚪ NEUTRAL — Models uncertain
 SHYAMMETL.NS,43.3,41.2,43.8,44.8,0,⚪ NEUTRAL — Models uncertain
-HUDCO.NS,43.1,40.2,44.7,44.5,0,⚪ NEUTRAL — Models uncertain
-SPICEJET.NS,43.1,47.4,37.7,44.4,0,⚪ NEUTRAL — Models uncertain
+VEDL.NS,43.3,41.9,42.9,45.1,0,⚪ NEUTRAL — Models uncertain
+ANGELONE.NS,43.3,39.2,46.6,44.1,0,⚪ NEUTRAL — Models uncertain
 TCS.NS,43.1,37.4,47.1,44.7,0,⚪ NEUTRAL — Models uncertain
+HUDCO.NS,43.1,40.2,44.7,44.5,0,⚪ NEUTRAL — Models uncertain
+SPICEJET.NS,43.1,47.1,37.9,44.2,0,⚪ NEUTRAL — Models uncertain
 JIOFIN.NS,43.0,41.2,43.1,44.5,0,⚪ NEUTRAL — Models uncertain
-GODREJPROP.NS,42.8,40.1,43.5,44.9,0,⚪ NEUTRAL — Models uncertain
-ULTRACEMCO.NS,42.7,38.6,45.5,44.2,0,⚪ NEUTRAL — Models uncertain
+RELIANCE.NS,43.0,41.4,42.2,45.2,0,⚪ NEUTRAL — Models uncertain
+DABUR.NS,42.8,40.2,43.5,44.6,0,⚪ NEUTRAL — Models uncertain
 SAIL.NS,42.7,39.1,44.7,44.4,0,⚪ NEUTRAL — Models uncertain
-RELIANCE.NS,42.5,40.1,42.2,45.2,0,⚪ NEUTRAL — Models uncertain
+ULTRACEMCO.NS,42.7,38.6,45.5,44.2,0,⚪ NEUTRAL — Models uncertain
+SKFINDIA.NS,42.6,40.9,42.2,44.7,0,⚪ NEUTRAL — Models uncertain
+GODREJPROP.NS,42.6,40.0,43.1,44.8,0,⚪ NEUTRAL — Models uncertain
 OLAELEC.NS,42.4,38.2,43.6,45.4,0,⚪ NEUTRAL — Models uncertain
+ADANIENSOL.NS,42.1,39.8,41.9,44.6,0,⚪ NEUTRAL — Models uncertain
 MINDAIND.NS,42.1,43.3,39.1,44.0,0,⚪ NEUTRAL — Models uncertain
-ADANIENSOL.NS,42.1,39.7,41.9,44.6,0,⚪ NEUTRAL — Models uncertain
-DABUR.NS,42.1,38.0,43.6,44.6,0,⚪ NEUTRAL — Models uncertain
 BDL.NS,41.9,45.3,35.4,44.9,0,🟠 MILD AVOID — 2-3 models agree
 BHARAT22ETF.NS,41.7,42.1,38.9,44.2,0,🟠 MILD AVOID — 2-3 models agree
-PDRP.NS,41.4,40.7,38.8,44.6,0,🟠 MILD AVOID — 2-3 models agree
 HCLTECH.NS,41.4,37.8,41.5,44.8,0,🟠 MILD AVOID — 2-3 models agree
-WESTLIFE.NS,41.3,35.8,43.5,44.6,0,🟠 MILD AVOID — 2-3 models agree
+PDRP.NS,41.4,40.7,38.8,44.6,0,🟠 MILD AVOID — 2-3 models agree
+WESTLIFE.NS,41.3,35.8,43.5,44.8,0,🟠 MILD AVOID — 2-3 models agree
+JYOTHYLAB.NS,41.2,43.0,35.5,44.9,0,🟠 MILD AVOID — 2-3 models agree
 BALAMINES.NS,41.2,40.8,38.0,44.7,0,🟠 MILD AVOID — 2-3 models agree
 TATACONSUM.NS,41.2,44.5,34.4,44.7,0,🟠 MILD AVOID — 2-3 models agree
-JYOTHYLAB.NS,41.2,43.0,35.5,44.9,0,🟠 MILD AVOID — 2-3 models agree
-HINDZINC.NS,41.1,43.2,35.1,44.9,0,🟠 MILD AVOID — 2-3 models agree
-LTIM.NS,41.0,41.4,37.7,44.0,0,🟠 MILD AVOID — 2-3 models agree
 BOSCHLTD.NS,41.0,42.6,34.9,45.5,0,🟠 MILD AVOID — 2-3 models agree
+M&M.NS,40.9,44.9,33.3,44.6,0,🟠 MILD AVOID — 2-3 models agree
 IRCON.NS,40.9,44.6,33.3,44.9,0,🟠 MILD AVOID — 2-3 models agree
-HINDALCO.NS,40.9,41.0,37.7,44.0,0,🟠 MILD AVOID — 2-3 models agree
 LUPIN.NS,40.9,41.9,35.7,45.1,0,🟠 MILD AVOID — 2-3 models agree
+HINDALCO.NS,40.9,40.9,37.7,44.0,0,🟠 MILD AVOID — 2-3 models agree
 SJVN.NS,40.8,42.9,35.1,44.4,0,🟠 MILD AVOID — 2-3 models agree
-IIFL.NS,40.6,38.7,39.1,44.1,0,🟠 MILD AVOID — 2-3 models agree
-M&M.NS,40.5,43.5,33.5,44.5,0,🟠 MILD AVOID — 2-3 models agree
-JPPOWER.NS,40.5,43.2,34.5,43.9,0,🟠 MILD AVOID — 2-3 models agree
+JPPOWER.NS,40.8,43.2,35.2,43.9,0,🟠 MILD AVOID — 2-3 models agree
+LTIM.NS,40.8,41.9,36.5,44.1,0,🟠 MILD AVOID — 2-3 models agree
+IIFL.NS,40.7,38.9,39.1,44.1,0,🟠 MILD AVOID — 2-3 models agree
 NBCC.NS,40.4,40.1,36.7,44.6,0,🟠 MILD AVOID — 2-3 models agree
-BLS.NS,40.2,40.9,34.7,45.0,0,🟠 MILD AVOID — 2-3 models agree
+HINDZINC.NS,40.1,43.2,32.2,44.9,0,🟠 MILD AVOID — 2-3 models agree
+BLS.NS,40.1,40.8,34.7,45.0,0,🟠 MILD AVOID — 2-3 models agree
 JUBLFOOD.NS,40.1,40.7,34.8,44.8,0,🟠 MILD AVOID — 2-3 models agree
-KPIL.NS,40.1,40.2,35.5,44.7,0,🟠 MILD AVOID — 2-3 models agree
 TORNTPHARM.NS,40.1,40.8,35.6,44.0,0,🟠 MILD AVOID — 2-3 models agree
+KPIL.NS,40.1,40.2,35.5,44.7,0,🟠 MILD AVOID — 2-3 models agree
 IRFC.NS,40.0,40.5,34.2,45.3,0,🟠 MILD AVOID — 2-3 models agree
-BAJFINANCE.NS,39.7,39.7,35.6,43.9,0,🟠 MILD AVOID — 2-3 models agree
+HDFCBANK.NS,39.9,39.4,34.7,45.6,0,🟠 MILD AVOID — 2-3 models agree
+BAJFINANCE.NS,39.7,39.7,35.5,43.9,0,🟠 MILD AVOID — 2-3 models agree
+AXISBANK.NS,39.7,38.7,35.0,45.4,0,🟠 MILD AVOID — 2-3 models agree
 GRANULES.NS,39.7,41.6,33.7,43.7,0,🟠 MILD AVOID — 2-3 models agree
 ACC.NS,39.6,36.5,38.1,44.1,0,🟠 MILD AVOID — 2-3 models agree
+LT.NS,39.5,41.2,33.2,44.1,0,🟠 MILD AVOID — 2-3 models agree
 DATAPATTNS.NS,39.5,42.9,31.4,44.3,0,🟠 MILD AVOID — 2-3 models agree
 SOBHA.NS,39.5,35.6,38.7,44.1,0,🟠 MILD AVOID — 2-3 models agree
-LT.NS,39.5,41.2,33.2,44.1,0,🟠 MILD AVOID — 2-3 models agree
-INDIGO.NS,39.4,38.6,34.1,45.4,0,🟠 MILD AVOID — 2-3 models agree
-HDFCBANK.NS,39.4,37.8,34.7,45.6,0,🟠 MILD AVOID — 2-3 models agree
 RVNL.NS,39.4,41.2,32.9,44.1,0,🟠 MILD AVOID — 2-3 models agree
+INDIGO.NS,39.4,38.6,34.1,45.4,0,🟠 MILD AVOID — 2-3 models agree
 BANKBARODA.NS,39.3,38.1,36.0,43.9,0,🟠 MILD AVOID — 2-3 models agree
+TIINDIA.NS,39.2,36.2,37.8,43.7,0,🟠 MILD AVOID — 2-3 models agree
 MPHASIS.NS,39.2,36.3,36.5,44.8,0,🟠 MILD AVOID — 2-3 models agree
-TIINDIA.NS,39.2,36.1,37.8,43.7,0,🟠 MILD AVOID — 2-3 models agree
-AXISBANK.NS,39.2,38.7,33.4,45.4,0,🟠 MILD AVOID — 2-3 models agree
 TATAELXSI.NS,39.2,38.2,35.0,44.4,0,🟠 MILD AVOID — 2-3 models agree
-SBIN.NS,39.1,35.1,36.8,45.3,0,🟠 MILD AVOID — 2-3 models agree
-DRREDDY.NS,39.1,35.5,37.9,44.0,0,🟠 MILD AVOID — 2-3 models agree
-HAVELLS.NS,39.1,40.3,32.6,44.3,0,🟠 MILD AVOID — 2-3 models agree
 GAIL.NS,39.1,39.1,32.9,45.4,0,🟠 MILD AVOID — 2-3 models agree
-DEEPAKNTR.NS,39.0,39.7,32.5,44.8,0,🟠 MILD AVOID — 2-3 models agree
-BHARATFORG.NS,39.0,40.2,31.7,45.3,0,🟠 MILD AVOID — 2-3 models agree
+HAVELLS.NS,39.1,40.3,32.6,44.3,0,🟠 MILD AVOID — 2-3 models agree
+DRREDDY.NS,39.1,35.5,37.9,44.0,0,🟠 MILD AVOID — 2-3 models agree
+SBIN.NS,39.1,35.1,36.8,45.3,0,🟠 MILD AVOID — 2-3 models agree
 ABBOTINDIA.NS,38.9,40.3,31.5,44.9,0,🟠 MILD AVOID — 2-3 models agree
 APLAPOLLO.NS,38.8,41.3,31.1,43.9,0,🟠 MILD AVOID — 2-3 models agree
-DEVYANI.NS,38.8,38.3,33.8,44.4,0,🟠 MILD AVOID — 2-3 models agree
-ZENSARTECH.NS,38.7,37.6,33.6,44.9,0,🟠 MILD AVOID — 2-3 models agree
+DEVYANI.NS,38.8,38.3,33.6,44.4,0,🟠 MILD AVOID — 2-3 models agree
+DEEPAKNTR.NS,38.8,39.0,32.5,44.8,0,🟠 MILD AVOID — 2-3 models agree
 SUZLON.NS,38.7,34.9,37.3,43.9,0,🟠 MILD AVOID — 2-3 models agree
-NTPC.NS,38.6,37.4,34.6,43.9,0,🟠 MILD AVOID — 2-3 models agree
+ZENSARTECH.NS,38.7,37.6,33.6,44.9,0,🟠 MILD AVOID — 2-3 models agree
 IPCALAB.NS,38.6,37.2,34.2,44.3,0,🟠 MILD AVOID — 2-3 models agree
-MAXHEALTH.NS,38.5,35.9,34.9,44.5,0,🟠 MILD AVOID — 2-3 models agree
-NAM-INDIA.NS,38.5,37.0,34.2,44.3,0,🟠 MILD AVOID — 2-3 models agree
-LEMONTREE.NS,38.5,35.9,34.9,44.7,0,🟠 MILD AVOID — 2-3 models agree
-ALKYLAMINE.NS,38.5,36.9,34.5,44.1,0,🟠 MILD AVOID — 2-3 models agree
-ONGC.NS,38.5,39.6,31.5,44.4,0,🟠 MILD AVOID — 2-3 models agree
-JSWSTEEL.NS,38.5,35.9,35.6,44.1,0,🟠 MILD AVOID — 2-3 models agree
-SUNPHARMA.NS,38.5,37.2,34.4,43.8,0,🟠 MILD AVOID — 2-3 models agree
+ALKYLAMINE.NS,38.6,37.1,34.4,44.2,0,🟠 MILD AVOID — 2-3 models agree
+BRIGADE.NS,38.6,37.7,34.2,44.0,0,🟠 MILD AVOID — 2-3 models agree
 COFORGE.NS,38.5,35.9,35.5,44.1,0,🟠 MILD AVOID — 2-3 models agree
-MASTEK.NS,38.4,38.0,32.2,44.8,0,🟠 MILD AVOID — 2-3 models agree
-BRITANNIA.NS,38.4,38.6,32.4,44.2,0,🟠 MILD AVOID — 2-3 models agree
+SUNPHARMA.NS,38.5,37.2,34.4,43.8,0,🟠 MILD AVOID — 2-3 models agree
+NAM-INDIA.NS,38.5,37.1,34.2,44.3,0,🟠 MILD AVOID — 2-3 models agree
+BRITANNIA.NS,38.5,38.5,32.5,44.5,0,🟠 MILD AVOID — 2-3 models agree
+LEMONTREE.NS,38.5,35.9,34.9,44.7,0,🟠 MILD AVOID — 2-3 models agree
+ONGC.NS,38.5,39.6,31.5,44.4,0,🟠 MILD AVOID — 2-3 models agree
+NTPC.NS,38.5,37.2,34.3,43.9,0,🟠 MILD AVOID — 2-3 models agree
+MASTEK.NS,38.4,38.0,32.2,45.0,0,🟠 MILD AVOID — 2-3 models agree
+APOLLOHOSP.NS,38.4,38.6,33.1,43.4,0,🟠 MILD AVOID — 2-3 models agree
 MANKIND.NS,38.4,37.7,33.1,44.4,0,🟠 MILD AVOID — 2-3 models agree
+TRENT.NS,38.4,39.9,31.0,44.2,0,🟠 MILD AVOID — 2-3 models agree
+ETERNAL.NS,38.4,36.0,35.2,43.9,0,🟠 MILD AVOID — 2-3 models agree
 ABB.NS,38.3,39.3,31.4,44.3,0,🟠 MILD AVOID — 2-3 models agree
-PNCINFRA.NS,38.3,36.2,33.7,45.0,0,🟠 MILD AVOID — 2-3 models agree
 ADANIPORTS.NS,38.3,36.3,35.3,43.3,0,🟠 MILD AVOID — 2-3 models agree
+PNCINFRA.NS,38.3,36.2,33.7,45.0,0,🟠 MILD AVOID — 2-3 models agree
 PHOENIXLTD.NS,38.3,37.1,33.0,44.7,0,🟠 MILD AVOID — 2-3 models agree
-AFFLE.NS,38.2,36.3,34.0,44.4,0,🟠 MILD AVOID — 2-3 models agree
-HDFCAMC.NS,38.2,37.2,32.9,44.4,0,🟠 MILD AVOID — 2-3 models agree
-APOLLOHOSP.NS,38.1,38.0,33.0,43.4,0,🟠 MILD AVOID — 2-3 models agree
+AFFLE.NS,38.2,36.3,33.8,44.4,0,🟠 MILD AVOID — 2-3 models agree
+UPL.NS,38.2,33.8,37.4,43.5,0,🟠 MILD AVOID — 2-3 models agree
 EIHOTEL.NS,38.1,38.4,31.0,44.9,0,🟠 MILD AVOID — 2-3 models agree
 BPCL.NS,38.1,37.8,32.4,44.3,0,🟠 MILD AVOID — 2-3 models agree
-CESC.NS,38.0,37.4,32.7,44.0,0,🟠 MILD AVOID — 2-3 models agree
-PAYTM.NS,38.0,37.4,32.3,44.4,0,🟠 MILD AVOID — 2-3 models agree
-SIEMENS.NS,38.0,37.5,32.5,44.1,0,🟠 MILD AVOID — 2-3 models agree
-UPL.NS,38.0,33.8,36.7,43.5,0,🟠 MILD AVOID — 2-3 models agree
+HDFCAMC.NS,38.1,37.2,32.7,44.4,0,🟠 MILD AVOID — 2-3 models agree
+JSWSTEEL.NS,38.0,35.9,34.1,44.1,0,🟠 MILD AVOID — 2-3 models agree
 TITAN.NS,38.0,38.0,32.2,43.9,0,🟠 MILD AVOID — 2-3 models agree
-UTIAMC.NS,37.9,36.0,33.7,44.0,0,🟠 MILD AVOID — 2-3 models agree
-TRENT.NS,37.9,38.5,31.0,44.2,0,🟠 MILD AVOID — 2-3 models agree
+SIEMENS.NS,38.0,37.5,32.5,44.1,0,🟠 MILD AVOID — 2-3 models agree
+PAYTM.NS,38.0,37.4,32.2,44.4,0,🟠 MILD AVOID — 2-3 models agree
+MAXHEALTH.NS,38.0,36.0,33.6,44.5,0,🟠 MILD AVOID — 2-3 models agree
+CESC.NS,38.0,37.4,32.7,44.0,0,🟠 MILD AVOID — 2-3 models agree
 TANLA.NS,37.9,36.1,33.6,44.0,0,🟠 MILD AVOID — 2-3 models agree
-ETERNAL.NS,37.9,36.0,33.9,43.9,0,🟠 MILD AVOID — 2-3 models agree
-BAJAJ-AUTO.NS,37.9,38.4,30.4,44.8,0,🟠 MILD AVOID — 2-3 models agree
-POWERGRID.NS,37.8,36.2,33.3,44.0,0,🟠 MILD AVOID — 2-3 models agree
+UTIAMC.NS,37.9,36.0,33.7,44.0,0,🟠 MILD AVOID — 2-3 models agree
+POWERGRID.NS,37.9,36.4,33.4,44.0,0,🟠 MILD AVOID — 2-3 models agree
+BSE.NS,37.8,37.9,31.5,44.1,0,🟠 MILD AVOID — 2-3 models agree
 SAPPHIRE.NS,37.8,38.2,30.9,44.3,0,🟠 MILD AVOID — 2-3 models agree
 INFY.NS,37.8,35.3,33.8,44.4,0,🟠 MILD AVOID — 2-3 models agree
-UBL.NS,37.8,35.5,34.0,43.8,0,🟠 MILD AVOID — 2-3 models agree
-BSE.NS,37.8,37.9,31.5,44.1,0,🟠 MILD AVOID — 2-3 models agree
 SHREECEM.NS,37.8,32.2,37.4,43.8,0,🟠 MILD AVOID — 2-3 models agree
+BAJAJ-AUTO.NS,37.8,38.4,30.3,44.8,0,🟠 MILD AVOID — 2-3 models agree
+PIDILITIND.NS,37.8,36.7,32.1,44.5,0,🟠 MILD AVOID — 2-3 models agree
 ATGL.NS,37.8,36.1,33.1,44.2,0,🟠 MILD AVOID — 2-3 models agree
-BRIGADE.NS,37.7,35.5,33.6,44.1,0,🟠 MILD AVOID — 2-3 models agree
-PIDILITIND.NS,37.7,36.6,32.1,44.5,0,🟠 MILD AVOID — 2-3 models agree
-ZYDUSLIFE.NS,37.7,37.0,31.7,44.4,0,🟠 MILD AVOID — 2-3 models agree
+UBL.NS,37.7,36.0,33.4,43.8,0,🟠 MILD AVOID — 2-3 models agree
+ZYDUSLIFE.NS,37.7,37.0,31.7,44.5,0,🟠 MILD AVOID — 2-3 models agree
+VOLTAS.NS,37.7,35.8,32.3,44.9,0,🟠 MILD AVOID — 2-3 models agree
 CIPLA.NS,37.7,36.0,33.4,43.8,0,🟠 MILD AVOID — 2-3 models agree
-IOC.NS,37.6,39.6,28.8,44.4,0,🟠 MILD AVOID — 2-3 models agree
-LODHA.NS,37.6,33.2,35.6,44.1,0,🟠 MILD AVOID — 2-3 models agree
-MUTHOOTFIN.NS,37.6,37.3,31.4,44.1,0,🟠 MILD AVOID — 2-3 models agree
 ICICIBANK.NS,37.6,37.4,31.0,44.5,0,🟠 MILD AVOID — 2-3 models agree
+IOC.NS,37.6,39.6,28.8,44.4,0,🟠 MILD AVOID — 2-3 models agree
+MUTHOOTFIN.NS,37.6,37.3,31.4,44.1,0,🟠 MILD AVOID — 2-3 models agree
+BHARATFORG.NS,37.6,35.1,33.0,44.5,0,🟠 MILD AVOID — 2-3 models agree
 COLPAL.NS,37.6,35.2,33.1,44.4,0,🟠 MILD AVOID — 2-3 models agree
 MOTHERSON.NS,37.6,36.0,32.4,44.4,0,🟠 MILD AVOID — 2-3 models agree
-AUROPHARMA.NS,37.5,38.0,30.0,44.6,0,🟠 MILD AVOID — 2-3 models agree
 ADANIENT.NS,37.5,35.0,33.3,44.3,0,🟠 MILD AVOID — 2-3 models agree
-TORNTPOWER.NS,37.4,35.1,33.0,44.3,0,🟠 MILD AVOID — 2-3 models agree
-BLUESTARCO.NS,37.4,35.8,32.5,43.8,0,🟠 MILD AVOID — 2-3 models agree
+AUROPHARMA.NS,37.5,38.0,30.0,44.6,0,🟠 MILD AVOID — 2-3 models agree
 EASEMYTRIP.NS,37.4,36.1,31.4,44.7,0,🟠 MILD AVOID — 2-3 models agree
-MON100.NS,37.4,36.0,31.8,44.3,0,🟠 MILD AVOID — 2-3 models agree
 SONACOMS.NS,37.4,33.0,35.5,43.7,0,🟠 MILD AVOID — 2-3 models agree
+TORNTPOWER.NS,37.4,35.1,32.9,44.3,0,🟠 MILD AVOID — 2-3 models agree
 WIPRO.NS,37.4,36.0,31.7,44.3,0,🟠 MILD AVOID — 2-3 models agree
-OBEROIRLTY.NS,37.4,37.6,30.2,44.4,0,🟠 MILD AVOID — 2-3 models agree
-AJANTPHARM.NS,37.3,40.0,28.0,44.1,0,🟠 MILD AVOID — 2-3 models agree
-GODREJCP.NS,37.3,36.6,30.4,44.8,0,🟠 MILD AVOID — 2-3 models agree
-VOLTAS.NS,37.3,34.8,32.3,44.9,0,🟠 MILD AVOID — 2-3 models agree
-BAJAJFINSV.NS,37.3,37.4,30.2,44.3,0,🟠 MILD AVOID — 2-3 models agree
-TECHM.NS,37.3,32.2,35.2,44.6,0,🟠 MILD AVOID — 2-3 models agree
-CHOLAFIN.NS,37.3,34.3,32.6,45.0,0,🟠 MILD AVOID — 2-3 models agree
+MON100.NS,37.3,36.0,31.7,44.3,0,🟠 MILD AVOID — 2-3 models agree
 GOLDBEES.NS,37.3,38.5,29.5,43.9,0,🟠 MILD AVOID — 2-3 models agree
 MARICO.NS,37.3,33.5,34.9,43.5,0,🟠 MILD AVOID — 2-3 models agree
 HAL.NS,37.3,39.5,28.0,44.6,0,🟠 MILD AVOID — 2-3 models agree
+GODREJCP.NS,37.3,36.6,30.4,44.8,0,🟠 MILD AVOID — 2-3 models agree
+TECHM.NS,37.3,32.2,35.2,44.6,0,🟠 MILD AVOID — 2-3 models agree
+BAJAJFINSV.NS,37.3,37.4,30.2,44.3,0,🟠 MILD AVOID — 2-3 models agree
+IGL.NS,37.3,35.4,32.6,43.9,0,🟠 MILD AVOID — 2-3 models agree
+CHOLAFIN.NS,37.3,34.3,32.6,45.0,0,🟠 MILD AVOID — 2-3 models agree
 FORTIS.NS,37.3,34.2,33.6,43.9,0,🟠 MILD AVOID — 2-3 models agree
-SCHAEFFLER.NS,37.2,35.2,32.4,43.9,0,🟠 MILD AVOID — 2-3 models agree
+AJANTPHARM.NS,37.3,40.0,28.0,44.1,0,🟠 MILD AVOID — 2-3 models agree
+LODHA.NS,37.2,32.4,35.2,44.0,0,🟠 MILD AVOID — 2-3 models agree
 EICHERMOT.NS,37.2,35.5,32.0,44.0,0,🟠 MILD AVOID — 2-3 models agree
-IGL.NS,37.2,35.2,32.6,43.9,0,🟠 MILD AVOID — 2-3 models agree
+BLUESTARCO.NS,37.2,35.3,32.5,43.8,0,🟠 MILD AVOID — 2-3 models agree
+SCHAEFFLER.NS,37.2,35.2,32.4,43.9,0,🟠 MILD AVOID — 2-3 models agree
 PAGEIND.NS,37.1,35.8,30.9,44.6,0,🟠 MILD AVOID — 2-3 models agree
+OBEROIRLTY.NS,37.1,38.2,28.7,44.4,0,🟠 MILD AVOID — 2-3 models agree
 AARTIIND.NS,37.0,37.7,29.4,44.0,0,🟠 MILD AVOID — 2-3 models agree
 BHARTIARTL.NS,37.0,37.9,29.7,43.3,0,🟠 MILD AVOID — 2-3 models agree
 NHPC.NS,37.0,36.8,30.1,44.0,0,🟠 MILD AVOID — 2-3 models agree
-TATATECH.NS,36.9,34.6,30.9,45.3,0,🟠 MILD AVOID — 2-3 models agree
-ADANIPOWER.NS,36.9,36.1,30.4,44.1,0,🟠 MILD AVOID — 2-3 models agree
+MMTC.NS,37.0,35.2,31.3,44.5,0,🟠 MILD AVOID — 2-3 models agree
+NYKAA.NS,36.9,34.5,33.0,43.3,0,🟠 MILD AVOID — 2-3 models agree
 INDIAMART.NS,36.9,36.6,29.4,44.7,0,🟠 MILD AVOID — 2-3 models agree
-KAYNES.NS,36.9,35.9,30.5,44.3,0,🟠 MILD AVOID — 2-3 models agree
 HOMEFIRST.NS,36.9,35.6,31.4,43.8,0,🟠 MILD AVOID — 2-3 models agree
-MANAPPURAM.NS,36.8,36.4,29.5,44.5,0,🟠 MILD AVOID — 2-3 models agree
+TATATECH.NS,36.9,34.6,30.9,45.3,0,🟠 MILD AVOID — 2-3 models agree
+KAYNES.NS,36.9,35.9,30.5,44.3,0,🟠 MILD AVOID — 2-3 models agree
+BERGEPAINT.NS,36.9,34.7,31.8,44.1,0,🟠 MILD AVOID — 2-3 models agree
+ADANIPOWER.NS,36.9,36.1,30.4,44.1,0,🟠 MILD AVOID — 2-3 models agree
+BHEL.NS,36.8,34.9,31.6,44.0,0,🟠 MILD AVOID — 2-3 models agree
+MANAPPURAM.NS,36.8,36.4,29.5,44.7,0,🟠 MILD AVOID — 2-3 models agree
 RADICO.NS,36.8,34.1,31.8,44.5,0,🟠 MILD AVOID — 2-3 models agree
-BHEL.NS,36.8,34.8,31.8,44.0,0,🟠 MILD AVOID — 2-3 models agree
-NYKAA.NS,36.8,34.4,32.9,43.3,0,🟠 MILD AVOID — 2-3 models agree
-IOB.NS,36.8,33.4,33.7,43.3,0,🟠 MILD AVOID — 2-3 models agree
-TATACOMM.NS,36.7,34.0,31.7,44.5,0,🟠 MILD AVOID — 2-3 models agree
 DELTACORP.NS,36.7,35.3,30.5,44.3,0,🟠 MILD AVOID — 2-3 models agree
+IOB.NS,36.7,33.4,33.6,43.3,0,🟠 MILD AVOID — 2-3 models agree
+TATACOMM.NS,36.7,34.0,31.5,44.5,0,🟠 MILD AVOID — 2-3 models agree
 KEC.NS,36.6,35.2,30.1,44.5,0,🟠 MILD AVOID — 2-3 models agree
-ALKEM.NS,36.5,33.8,32.3,43.5,0,🟠 MILD AVOID — 2-3 models agree
 ADANIGREEN.NS,36.5,32.3,33.3,43.9,0,🟠 MILD AVOID — 2-3 models agree
-NATCOPHARM.NS,36.4,35.0,30.1,44.1,0,🟠 MILD AVOID — 2-3 models agree
-LTM.NS,36.3,34.4,30.6,44.0,0,🟠 MILD AVOID — 2-3 models agree
+ALKEM.NS,36.5,33.8,32.3,43.5,0,🟠 MILD AVOID — 2-3 models agree
+LTM.NS,36.4,34.4,30.9,44.0,0,🟠 MILD AVOID — 2-3 models agree
+NATCOPHARM.NS,36.4,35.1,30.1,44.1,0,🟠 MILD AVOID — 2-3 models agree
 NAVINFLUOR.NS,36.3,34.0,30.4,44.7,0,🟠 MILD AVOID — 2-3 models agree
 YESBANK.NS,36.1,36.1,28.6,43.7,0,🟠 MILD AVOID — 2-3 models agree
 SYNGENE.NS,35.8,34.9,27.8,44.8,0,🟠 MILD AVOID — 2-3 models agree
-LAURUSLABS.NS,35.8,34.6,28.4,44.3,0,🟠 MILD AVOID — 2-3 models agree
-BERGEPAINT.NS,35.7,32.5,30.7,44.1,0,🟠 MILD AVOID — 2-3 models agree
+LAURUSLABS.NS,35.6,34.1,28.4,44.3,0,🟠 MILD AVOID — 2-3 models agree
 BIOCON.NS,35.6,32.9,30.1,43.9,0,🟠 MILD AVOID — 2-3 models agree
-MMTC.NS,35.4,32.8,29.1,44.4,0,🟠 MILD AVOID — 2-3 models agree
 FIVESTAR.NS,35.0,31.3,30.2,43.6,0,🟠 MILD AVOID — 2-3 models agree
-TIMKEN.NS,34.9,34.2,27.2,43.2,0,🟠 MILD AVOID — 2-3 models agree
 INDUSINDBK.NS,34.9,33.5,26.9,44.4,0,🟠 MILD AVOID — 2-3 models agree
+TIMKEN.NS,34.8,34.2,27.2,43.2,0,🟠 MILD AVOID — 2-3 models agree
 VINATIORGA.NS,34.3,30.8,28.3,43.8,0,🟠 MILD AVOID — 2-3 models agree
-BANSALWIRE.NS,34.0,31.4,26.7,43.8,0,🟠 MILD AVOID — 2-3 models agree
+BANSALWIRE.NS,34.0,31.4,26.7,44.0,0,🟠 MILD AVOID — 2-3 models agree
